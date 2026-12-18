@@ -4,8 +4,8 @@ import type { LucideIcon } from 'lucide-react';
 
 type IconName = {
   [Name in keyof typeof LucideIcons]: (typeof LucideIcons)[Name] extends LucideIcon
-    ? Name
-    : never;
+  ? Name
+  : never;
 }[keyof typeof LucideIcons];
 
 interface IconProps extends Omit<SVGProps<SVGSVGElement>, 'name'> {
@@ -34,7 +34,14 @@ export const Icon: FC<IconProps> = ({
   const sizeValue = sizeMap[size];
   const IconComponent = LucideIcons[name];
 
-  return <IconComponent size={sizeValue} className={className} color={color} title={title} {...props} />;
+  return (
+    <IconComponent
+      size={sizeValue}
+      className={className}
+      color={color}
+      {...props}
+    />
+  );
 };
 
 Icon.displayName = 'Icon';
