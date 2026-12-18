@@ -12,7 +12,7 @@ const Avatar: FC<AvatarProps> = ({ src, alt, className }) => {
   return (
     <Image
       className={cn(
-        'inline-block size-12 rounded-full ring-2 ring-white dark:ring-stroke-7 bg-background-2 dark:bg-background-5',
+        'inline-block size-12 rounded-full ring-2 ring-white  bg-background-2 ',
         className,
       )}
       src={src}

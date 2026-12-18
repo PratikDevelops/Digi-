@@ -1,11 +1,10 @@
 import ProcessImage from '@public/images/ns-img-49.png';
-import ProcessDarkImage from '@public/images/ns-img-dark-28.png';
 import Image from 'next/image';
 import RevealAnimation from '../animation/RevealAnimation';
 
 const ProcessOperation = () => {
   return (
-    <section className="bg-background-1 dark:bg-background-6 space-y-[70px] py-[100px]">
+    <section className="bg-background-1  space-y-[70px] py-[100px]">
       <div className="main-container space-y-[70px]">
         <div className="mx-auto max-w-[804px] space-y-5 text-center">
           <RevealAnimation delay={0.1}>
@@ -17,7 +16,7 @@ const ProcessOperation = () => {
             </RevealAnimation>
             <RevealAnimation delay={0.3}>
               <p className="mx-auto max-w-[802px]">
-                Starting a technical project with Vergentos is straightforward. We've streamlined the initial engagement process so you can move from enquiry to kickoff quickly and confidently.
+                Starting a project with Digi InFusion begins with a clear conversation about requirements, scope and priorities.
               </p>
             </RevealAnimation>
           </div>
@@ -27,12 +26,7 @@ const ProcessOperation = () => {
             <RevealAnimation delay={0.4}>
               <div>
                 <figure className="mx-auto max-h-[547px] max-w-[478px] lg:mx-0">
-                  <Image src={ProcessImage} alt="process" className="block h-full w-full object-cover dark:hidden" />
-                  <Image
-                    src={ProcessDarkImage}
-                    alt="process"
-                    className="hidden h-full w-full object-cover dark:block"
-                  />
+                  <Image src={ProcessImage} alt="process" className="block h-full w-full object-cover " />
                 </figure>
               </div>
             </RevealAnimation>
@@ -40,46 +34,46 @@ const ProcessOperation = () => {
           <div className="col-span-12 lg:col-span-6 xl:col-span-7">
             <div className="space-y-5">
               <RevealAnimation delay={0.5}>
-                <div className="bg-background-3 dark:bg-background-7 mx-auto flex items-start gap-4 rounded-2xl px-7 py-5 sm:max-w-[596px] sm:gap-[22px] sm:rounded-[20px] sm:px-[34px] sm:py-6 lg:mx-0">
+                <div className="bg-background-3  mx-auto flex items-start gap-4 rounded-2xl px-7 py-5 sm:max-w-[596px] sm:gap-[22px] sm:rounded-[20px] sm:px-[34px] sm:py-6 lg:mx-0">
                   <div>
                     <div className="bg-ns-yellow text-tagline-1 text-secondary flex size-10 shrink-0 items-center justify-center rounded-full font-semibold">
                       1
                     </div>
                   </div>
                   <div className="space-y-1">
-                    <h3 className="text-secondary dark:text-accent text-lg leading-[27px] font-medium">
-                      Book a free consultation
+                    <h3 className="text-secondary  text-lg leading-[27px] font-medium">
+                      Start an enquiry
                     </h3>
                     <p>
-                      Schedule a 30-minute call with our lead engineer. We'll discuss your project, technical requirements, and whether we're the right fit for your business.
+                      Share your business needs, current digital presence and the outcome you want to improve.
                     </p>
                   </div>
                 </div>
               </RevealAnimation>
               <RevealAnimation delay={0.6}>
-                <div className="bg-background-3 dark:bg-background-7 mx-auto flex items-start gap-4 rounded-2xl px-7 py-5 sm:max-w-[596px] sm:gap-[22px] sm:rounded-[20px] sm:px-[34px] sm:py-6 lg:mx-0">
+                <div className="bg-background-3  mx-auto flex items-start gap-4 rounded-2xl px-7 py-5 sm:max-w-[596px] sm:gap-[22px] sm:rounded-[20px] sm:px-[34px] sm:py-6 lg:mx-0">
                   <div className="bg-ns-green text-tagline-1 text-secondary flex size-10 shrink-0 items-center justify-center rounded-full font-semibold">
                     2
                   </div>
                   <div className="space-y-1">
-                    <h3 className="text-secondary dark:text-accent text-lg leading-[27px] font-medium">
-                      Receive your fixed-price proposal
+                    <h3 className="text-secondary  text-lg leading-[27px] font-medium">
+                      Review the recommended scope
                     </h3>
                     <p>
-                      Within 48 hours, you'll receive a detailed technical specification and fixed-price quote. No surprises, no hourly rate anxiety—just clarity.
+                      We define the relevant services, approach, deliverables and timeline, with pricing discussed clearly before work begins.
                     </p>
                   </div>
                 </div>
               </RevealAnimation>
               <RevealAnimation delay={0.7}>
-                <div className="bg-background-3 dark:bg-background-7 mx-auto flex items-start gap-4 rounded-2xl px-7 py-5 sm:max-w-[596px] sm:gap-[22px] sm:rounded-[20px] sm:px-[34px] sm:py-6 lg:mx-0">
+                <div className="bg-background-3  mx-auto flex items-start gap-4 rounded-2xl px-7 py-5 sm:max-w-[596px] sm:gap-[22px] sm:rounded-[20px] sm:px-[34px] sm:py-6 lg:mx-0">
                   <div className="bg-ns-red text-tagline-1 text-secondary flex size-10 shrink-0 items-center justify-center rounded-full font-semibold">
                     3
                   </div>
                   <div className="space-y-1">
-                    <h3 className="text-secondary dark:text-accent text-lg leading-[27px] font-medium">Kick off your project</h3>
+                    <h3 className="text-secondary  text-lg leading-[27px] font-medium">                    Begin execution</h3>
                     <p>
-                      Once approved, we schedule a kickoff call, set up your project workspace, and begin the technical discovery phase. You're assigned a dedicated engineer from day one.
+                      Once scope is agreed, planning and reviews begin with clear communication throughout delivery.
                     </p>
                   </div>
                 </div>

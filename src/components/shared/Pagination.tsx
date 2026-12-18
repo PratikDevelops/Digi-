@@ -74,12 +74,12 @@ const Pagination = ({ totalItems, itemsPerPage, currentPage, onPageChange, class
         <button
           onClick={handlePrevious}
           disabled={currentPage === 1}
-          className="flex w-10 h-10 items-center justify-center border border-stroke-3 cursor-pointer dark:border-stroke-7 rounded-full hover:bg-primary-500 duration-300 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:bg-transparent">
+          className="flex w-10 h-10 items-center justify-center border border-stroke-3 cursor-pointer  rounded-full hover:bg-primary-500 duration-300 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:bg-transparent">
           <span>
             <svg xmlns="http://www.w3.org/2000/svg" width={14} height={12} viewBox="0 0 14 12" fill="none">
               <path
                 d="M12.5 6H1.5M1.5 6L6 1.5M1.5 6L6 10.5"
-                className="stroke-secondary dark:stroke-accent group-hover:stroke-white duration-300"
+                className="stroke-secondary  group-hover:stroke-white duration-300"
                 strokeWidth="1.5"
                 strokeLinecap="round"
                 strokeLinejoin="round"
@@ -93,7 +93,7 @@ const Pagination = ({ totalItems, itemsPerPage, currentPage, onPageChange, class
       {pageNumbers.map((page, index) => (
         <li key={index} className="group">
           {page === '...' ? (
-            <span className="flex w-10 h-10 items-center justify-center text-tagline-2 font-medium text-secondary/60 dark:text-accent/60">
+            <span className="flex w-10 h-10 items-center justify-center text-tagline-2 font-medium text-muted-foreground">
               ...
             </span>
           ) : (
@@ -102,7 +102,7 @@ const Pagination = ({ totalItems, itemsPerPage, currentPage, onPageChange, class
               className={`flex w-10 h-10 items-center text-tagline-2 font-medium justify-center rounded-full transition-all duration-300 ${
                 currentPage === page
                   ? 'bg-primary-500 text-accent'
-                  : 'text-tagline-2 dark:text-accent hover:bg-primary-500 hover:text-accent cursor-pointer'
+                  : 'text-tagline-2  hover:bg-primary-500 hover:text-accent cursor-pointer'
               }`}>
               {page}
             </button>
@@ -115,12 +115,12 @@ const Pagination = ({ totalItems, itemsPerPage, currentPage, onPageChange, class
         <button
           onClick={handleNext}
           disabled={currentPage === totalPages}
-          className="flex w-10 h-10 items-center justify-center border border-stroke-3 cursor-pointer dark:border-stroke-7 rounded-full hover:bg-primary-500 duration-300  disabled:cursor-not-allowed disabled:hover:bg-transparent">
+          className="flex w-10 h-10 items-center justify-center border border-stroke-3 cursor-pointer  rounded-full hover:bg-primary-500 duration-300  disabled:cursor-not-allowed disabled:hover:bg-transparent">
           <span>
             <svg xmlns="http://www.w3.org/2000/svg" width={14} height={12} viewBox="0 0 14 12" fill="none">
               <path
                 d="M1.5 6H12.5M12.5 6L8 1.5M12.5 6L8 10.5"
-                className="stroke-secondary dark:stroke-accent group-hover:stroke-white duration-300"
+                className="stroke-secondary  group-hover:stroke-white duration-300"
                 strokeWidth="1.5"
                 strokeLinecap="round"
                 strokeLinejoin="round"

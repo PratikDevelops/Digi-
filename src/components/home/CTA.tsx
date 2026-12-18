@@ -1,3 +1,4 @@
+
 import gradient5 from '@public/images/ns-img-497.png';
 import Image from 'next/image';
 import RevealAnimation from '../animation/RevealAnimation';
@@ -8,21 +9,41 @@ const AboutCTA = () => {
     <section className="py-[50px] md:py-20 lg:py-[100px]">
       <div className="mx-auto px-5 lg:max-w-[980px] xl:max-w-[1260px]">
         <RevealAnimation delay={0.1}>
-          <div className="bg-secondary dark:bg-background-7 relative overflow-hidden rounded-[20px] px-6 md:px-10 xl:px-20">
-            <div className="pointer-events-none absolute -bottom-52 left-7 -z-0 h-[600px] w-[600px] -translate-x-1/2 rotate-[120deg]">
-              <Image src={gradient5} alt="cta-bg" className="h-full w-full object-cover" />
+          <div className="bg-secondary relative isolate overflow-hidden rounded-[24px] px-6 md:px-10 xl:px-20">
+
+            {/* Background gradient */}
+            <div className="pointer-events-none absolute -right-32 -top-40 z-0 h-[500px] w-[500px] opacity-40 blur-[2px]">
+              <Image
+                src={gradient5}
+                alt=""
+                aria-hidden="true"
+                className="h-full w-full object-cover"
+              />
             </div>
+
+            <div className="pointer-events-none absolute -bottom-64 -left-40 z-0 h-[500px] w-[500px] opacity-30 blur-[3px]">
+              <Image
+                src={gradient5}
+                alt=""
+                aria-hidden="true"
+                className="h-full w-full rotate-180 object-cover"
+              />
+            </div>
+
+            {/* Subtle overlay */}
+            <div className="pointer-events-none absolute inset-0 z-0 bg-gradient-to-br from-transparent via-transparent to-black/10" />
+
             <SharedCTA
-              className="py-[50px] md:py-20 lg:py-[100px]"
-              ctaHeading="Transform your business with bespoke technical engineering."
-              ctaBtnText="Start Project"
-              badgeText="Start Your Journey"
-              badgeClass="badge badge-blur text-ns-green"
-              description="Our remote-first team is ready to build your solution. Contact Vergentos today."
-              headingClass="text-white dark:text-accent"
-              descriptionClass="text-white/80 dark:text-accent/60"
-              listTextClass="text-white/60 dark:text-accent/60"
-              inputFieldClass="text-white placeholder:text-white/50 border-white/30"
+              className="relative z-10 py-16 md:py-24 lg:py-28"
+              ctaHeading="Let's build something extraordinary together."
+              ctaBtnText="Start a Project"
+              badgeText="Your Next Big Move"
+              badgeClass="badge badge-blur text-accent"
+              description="Have an idea, a challenge, or a vision for your business? Let's turn it into a powerful digital experience with Digi InFusion."
+              headingClass="text-accent max-w-[750px]"
+              descriptionClass="text-primary-50"
+              listTextClass="text-primary-50"
+              inputFieldClass="text-accent placeholder:text-primary-50 border-accent"
             />
           </div>
         </RevealAnimation>

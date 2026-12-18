@@ -21,7 +21,7 @@ const Faq = () => {
                 <h2>Commonly Asked Questions</h2>
               </RevealAnimation>
               <RevealAnimation delay={0.3}>
-                <p className="text-secondary dark:text-accent max-w-[596px] md:w-full mx-auto">
+                <p className="text-secondary  max-w-[596px] md:w-full mx-auto">
                   We know that starting a new digital project comes with plenty of questions. We’ve answered the big ones right here to give you a clearer picture of how we work. Still curious? Drop us a message and we'll be happy to chat.
                 </p>
               </RevealAnimation>
@@ -38,11 +38,11 @@ const Faq = () => {
                 animationDelay={0.1}>
                 {faqData.map((item) => (
                   <AccordionItem
-                    className="bg-background-1 dark:bg-background-7 rounded-[20px] px-8"
+                    className="bg-background-1  rounded-[20px] px-8"
                     key={item.id}
                     value={item.id.toString()}>
                     <AccordionTrigger
-                      titleClassName="flex-1 text-left lg:text-heading-6 text-tagline-1 font-normal text-secondary dark:text-accent"
+                      titleClassName="flex-1 text-left lg:text-heading-6 text-tagline-1 font-normal text-secondary "
                       className="flex w-full cursor-pointer items-center justify-between pt-5 pb-5 sm:pt-8 sm:pb-8"
                       value={item.id.toString()}
                       iconType="arrow">

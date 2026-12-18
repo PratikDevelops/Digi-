@@ -26,7 +26,7 @@ const TabList: React.FC<TabListProps> = ({ children, variant = 'desktop', classN
   const getClassName = (): string => {
     if (variant === 'desktop') {
       return cn(
-        'tab-bar border-stroke-2 dark:border-stroke-6 relative mb-14 hidden items-center justify-center border-b lg:mb-[72px] lg:flex',
+        'tab-bar border-stroke-2  relative mb-14 hidden items-center justify-center border-b lg:mb-[72px] lg:flex',
         className,
       );
     } else {

@@ -5,10 +5,6 @@ Common Styles all over the sites
   @apply box-border;
 }
 
-[data-ns-animate] {
-  opacity: 0;
-}
-
 /* ==========Container========== */
 
 @utility main-container {
@@ -27,11 +23,11 @@ Common Styles all over the sites
 
 /* ==========FOOTER========== */
 .footer-link {
-  @apply text-tagline-1 max-[426px]:text-tagline-2 text-primary-50 relative inline-block overflow-hidden font-normal before:absolute before:bottom-0 before:left-0 before:h-px before:w-full before:origin-right before:scale-x-0 before:bg-white before:transition-transform before:duration-500 before:content-[''] hover:before:origin-left hover:before:scale-x-100 dark:before:bg-white;
+  @apply text-tagline-1 max-[426px]:text-tagline-2 text-primary-50 relative inline-block overflow-hidden font-normal before:absolute before:bottom-0 before:left-0 before:h-px before:w-full before:origin-right before:scale-x-0 before:bg-accent before:transition-transform before:duration-500 before:content-[''] hover:before:origin-left hover:before:scale-x-100;
 }
 
 .footer-link-v2 {
-  @apply text-tagline-1 text-secondary max-[426px]:text-tagline-2 dark:text-accent before:bg-secondary relative inline-block overflow-hidden font-normal before:absolute before:bottom-0 before:left-0 before:h-px before:w-full before:origin-right before:scale-x-0 before:transition-transform before:duration-500 before:content-[''] hover:before:origin-left hover:before:scale-x-100 dark:before:bg-white;
+  @apply text-tagline-1 text-secondary max-[426px]:text-tagline-2 before:bg-secondary relative inline-block overflow-hidden font-normal before:absolute before:bottom-0 before:left-0 before:h-px before:w-full before:origin-right before:scale-x-0 before:transition-transform before:duration-500 before:content-[''] hover:before:origin-left hover:before:scale-x-100;
 }
 
 .footer-social-link {
@@ -73,7 +69,7 @@ Common Styles all over the sites
     }
 
     strong {
-      @apply text-secondary dark:text-accent font-medium;
+      @apply text-secondary font-medium;
     }
   }
 
@@ -86,7 +82,7 @@ Common Styles all over the sites
     li {
       @apply flex items-center gap-3 first:mt-8;
       strong {
-        @apply text-secondary dark:text-accent font-medium;
+        @apply text-secondary font-medium;
       }
 
       &::before {
@@ -99,9 +95,6 @@ Common Styles all over the sites
         background-repeat: no-repeat;
       }
 
-      .dark &::before {
-        background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='20' height='20' rx='10' fill='%23fcfcfd'/%3E%3Cpath d='M9.31661 13.7561L14.7491 8.42144C15.0836 8.0959 15.0836 7.5697 14.7491 7.24416C14.4145 6.91861 13.8736 6.91861 13.539 7.24416L8.7116 11.9901L6.46096 9.78807C6.12636 9.46253 5.58554 9.46253 5.25095 9.78807C4.91635 10.1136 4.91635 10.6398 5.25095 10.9654L8.1066 13.7561C8.27347 13.9184 8.49253 14 8.7116 14C8.93067 14 9.14974 13.9184 9.31661 13.7561Z' fill='%23000000'/%3E%3C/svg%3E");
-      }
     }
   }
 }
@@ -135,9 +128,6 @@ Common Styles all over the sites
         background-repeat: no-repeat;
       }
 
-      .dark &::before {
-        background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='20' height='20' rx='10' fill='%23fcfcfd'/%3E%3Cpath d='M9.31661 13.7561L14.7491 8.42144C15.0836 8.0959 15.0836 7.5697 14.7491 7.24416C14.4145 6.91861 13.8736 6.91861 13.539 7.24416L8.7116 11.9901L6.46096 9.78807C6.12636 9.46253 5.58554 9.46253 5.25095 9.78807C4.91635 10.1136 4.91635 10.6398 5.25095 10.9654L8.1066 13.7561C8.27347 13.9184 8.49253 14 8.7116 14C8.93067 14 9.14974 13.9184 9.31661 13.7561Z' fill='%23000000'/%3E%3C/svg%3E");
-      }
     }
   }
 }
@@ -149,7 +139,7 @@ Common Styles all over the sites
     @apply text-heading-5 md:text-heading-4 mb-3 font-normal not-first:mt-7 lg:not-first:mt-[70px];
   }
   h4 {
-    @apply text-tagline-1 dark:text-accent before:bg-secondary dark:before:bg-accent mb-2 font-normal before:relative before:top-0.5 before:left-0 before:mr-1.5 before:inline-block before:h-2 before:w-2 before:-translate-y-1/2 before:rounded-full before:content-[''];
+    @apply text-tagline-1 text-accent before:bg-secondary mb-2 font-normal before:relative before:top-0.5 before:left-0 before:mr-1.5 before:inline-block before:h-2 before:w-2 before:-translate-y-1/2 before:rounded-full before:content-[''];
   }
   p {
     @apply pb-6;
@@ -161,19 +151,19 @@ Common Styles all over the sites
   ul {
     @apply space-y-4;
     li {
-      @apply text-tagline-1 dark:text-accent before:relative before:left-0 before:mr-3 before:h-5 before:w-5 before:content-[url('/images/icons/checkmark-white.svg')] before:max-md:top-0 before:md:top-1 dark:before:content-[url('/images/icons/checkmark-white.svg')];
+      @apply text-tagline-1 text-accent before:relative before:left-0 before:mr-3 before:h-5 before:w-5 before:content-[url('/images/icons/checkmark-white.svg')] before:max-md:top-0 before:md:top-1;
     }
   }
   ol {
     @apply space-y-4;
     li:first-child {
-      @apply text-tagline-1 dark:text-accent font-medium before:relative before:top-1 before:left-0 before:mr-3 before:h-5 before:w-5 before:content-[url('/images/icons/checkmark-white.svg')] dark:before:content-[url('/images/icons/checkmark-white.svg')];
+      @apply text-tagline-1 text-accent font-medium before:relative before:top-1 before:left-0 before:mr-3 before:h-5 before:w-5 before:content-[url('/images/icons/checkmark-white.svg')];
     }
     li:nth-child(2) {
-      @apply text-tagline-1 dark:text-accent font-medium before:relative before:top-1 before:left-0 before:mr-3 before:h-5 before:w-5 before:content-[url('/images/icons/checkmark-white.svg')] dark:before:content-[url('/images/icons/checkmark-white.svg')];
+      @apply text-tagline-1 text-accent font-medium before:relative before:top-1 before:left-0 before:mr-3 before:h-5 before:w-5 before:content-[url('/images/icons/checkmark-white.svg')];
     }
     li:last-child {
-      @apply text-tagline-1 dark:text-accent font-medium before:relative before:top-1 before:left-0 before:mr-3 before:h-5 before:w-5 before:content-[url('/images/icons/checkmark-white.svg')] dark:before:content-[url('/images/icons/checkmark-white.svg')];
+      @apply text-tagline-1 text-accent font-medium before:relative before:top-1 before:left-0 before:mr-3 before:h-5 before:w-5 before:content-[url('/images/icons/checkmark-white.svg')];
     }
   }
 }
@@ -194,7 +184,7 @@ Common Styles all over the sites
   ul {
     @apply space-y-3;
     li {
-      @apply text-tagline-1 text-secondary/60 dark:text-accent/60 before:bg-secondary dark:before:bg-accent mb-2 font-normal before:relative before:left-0 before:mr-2 before:inline-block before:h-1.5 before:w-1.5 before:-translate-y-1/2 before:rounded-full before:content-[''];
+      @apply text-tagline-1 text-muted-foreground before:bg-secondary mb-2 font-normal before:relative before:left-0 before:mr-2 before:inline-block before:h-1.5 before:w-1.5 before:-translate-y-1/2 before:rounded-full before:content-[''];
     }
   }
 }
@@ -207,7 +197,7 @@ Common Styles all over the sites
 .analytics {
   ul {
     li {
-      @apply before:bg-secondary dark:before:bg-accent list-none before:relative before:left-0 before:mr-2 before:inline-block before:h-1.5 before:w-1.5 before:-translate-y-1/2 before:rounded-full before:content-[''];
+      @apply before:bg-secondary list-none before:relative before:left-0 before:mr-2 before:inline-block before:h-1.5 before:w-1.5 before:-translate-y-1/2 before:rounded-full before:content-[''];
     }
   }
 }
@@ -215,7 +205,7 @@ Common Styles all over the sites
 /* ==========AUTHENTICATION========== */
 
 .auth-form-input {
-  @apply border-stroke-3 bg-background-1 placeholder:text-tagline-2 placeholder:text-secondary/60 text-secondary text-tagline-1 dark:bg-background-6 dark:border-stroke-7 dark:placeholder:text-accent/60 dark:text-accent block h-[45px] w-full rounded-full border px-[18px] py-3 font-normal placeholder:font-normal focus:ring-0 focus:outline-none;
+  @apply border-stroke-3 bg-background-1 placeholder:text-tagline-2 placeholder:text-muted-foreground text-secondary text-tagline-1 block h-[45px] w-full rounded-full border px-[18px] py-3 font-normal placeholder:font-normal focus:ring-0 focus:outline-none;
 }
 
 /* ==========CASE STUDY DETAILS========== */
@@ -223,7 +213,7 @@ Common Styles all over the sites
 .case-study-details {
   ul {
     li {
-      @apply text-tagline-1 text-secondary/60;
+      @apply text-tagline-1 text-muted-foreground;
       strong {
         @apply text-secondary text-tagline-1 font-medium;
       }
@@ -235,7 +225,7 @@ Common Styles all over the sites
   ul {
     @apply space-y-4;
     li {
-      @apply text-tagline-1 before:bg-secondary dark:before:bg-accent before:relative before:top-[-1.8px] before:mr-3 before:inline-block before:size-2 before:rounded-full before:content-[''];
+      @apply text-tagline-1 before:bg-secondary before:relative before:top-[-1.8px] before:mr-3 before:inline-block before:size-2 before:rounded-full before:content-[''];
     }
   }
 }
@@ -263,9 +253,9 @@ Common Styles all over the sites
     @apply mt-18;
   }
   ul {
-    @apply marker:text-secondary dark:marker:text-accent list-disc space-y-2 ps-5;
+    @apply marker:text-secondary list-disc space-y-2 ps-5;
     li {
-      @apply text-secondary/60 dark:text-accent/60;
+      @apply text-muted-foreground;
     }
   }
 }
@@ -347,7 +337,7 @@ Common Styles all over the sites
 
 .table-of-contents .table-of-list li:hover span:first-child,
 .table-of-contents .table-of-list li:hover a span {
-  @apply text-secondary dark:text-accent;
+  @apply text-secondary;
 }
 
 .table-of-contents .table-of-list li span:last-child {
@@ -363,20 +353,17 @@ Common Styles all over the sites
 .hero-text-gradient {
   animation: textAnimate 5s linear infinite;
   background-size: 200%;
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: transparent;
+  color: #183b32;
   display: inline-block;
   background-repeat: no-repeat;
 }
 
 .hero-text-color-1 {
-  background-image: linear-gradient(45deg, #a585ff, #ffc2ad, #a585ff);
+  color: #183b32;
 }
 
 .hero-text-color-2 {
-  background-image: linear-gradient(45deg, #83e7ee, #f9eb57, #83e7ee);
+  color: #183b32;
 }
 
 @keyframes textAnimate {
@@ -391,23 +378,6 @@ Common Styles all over the sites
   }
 }
 
-#theme-toggle::before {
-  @apply absolute top-[-3px] right-[-4px] h-[7px] w-3.5 rotate-90 bg-radial-[circle_at_0_100%,transparent_6px,var(--color-background-8)_7px] bg-size-[50%_100%] bg-no-repeat content-[''];
-}
-
-#theme-toggle::after {
-  @apply absolute right-[-7px] bottom-[-7px] h-[7px] w-3.5 rotate-0 bg-radial-[circle_at_0_100%,transparent_6px,var(--color-background-8)_7px] bg-size-[50%_100%] bg-no-repeat content-[''];
-}
-
-.dark {
-  #theme-toggle::before {
-    @apply bg-radial-[circle_at_0_100%,transparent_6px,#ffffff_7px];
-  }
-
-  #theme-toggle::after {
-    @apply bg-radial-[circle_at_0_100%,transparent_6px,#ffffff_7px];
-  }
-}
 
 /*==========IMG BEFORE AFTER SLIDER========== */
 .after {

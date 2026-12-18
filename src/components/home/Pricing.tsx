@@ -22,23 +22,23 @@ interface PricingCard {
 const pricingData: PricingCard[] = [
   {
     id: 'mvp-build',
-    title: 'SaaS MVP Build',
-    description: 'Launch-ready SaaS products engineered to validate quickly and scale cleanly.',
+    title: 'Discovery',
+    description: 'Understand the business, audience, requirements and practical outcome.',
     isFeatured: false,
     features: [
-      { id: 'lean-scope', text: 'Lean Scope Definition', isActive: true },
+      { id: 'lean-scope', text: 'Requirements and challenges', isActive: true },
       { id: 'nextjs-build', text: 'Next.js & TypeScript Build', isActive: true },
-      { id: 'auth-billing', text: 'Auth & Stripe Integration', isActive: true },
+      { id: 'auth-billing', text: 'Business requirements and budget', isActive: true },
       { id: 'ux-design', text: 'Dashboard UI/UX Design', isActive: true },
     ],
   },
   {
     id: 'ai-platform',
-    title: 'AI-Native SaaS Platform',
-    description: 'Production AI agents, RAG, and intelligent automation embedded into your SaaS.',
+    title: 'Strategic Planning',
+    description: 'Define the recommended services, scope, milestones and approach.',
     isFeatured: true,
     features: [
-      { id: 'ai-impl', text: 'LLM Integration & Agents', isActive: true },
+      { id: 'ai-impl', text: 'Solution and technical approach', isActive: true },
       { id: 'rag-build', text: 'Vector DB & RAG Pipelines', isActive: true },
       { id: 'workflow-eng', text: 'AI-Native Feature Engineering', isActive: true },
       { id: 'tech-strat', text: 'Cost Engineering & Eval Suites', isActive: true },
@@ -46,11 +46,11 @@ const pricingData: PricingCard[] = [
   },
   {
     id: 'scale-engineering',
-    title: 'SaaS Scale Engineering',
-    description: 'Architecture, performance, and security engineering for growth-stage SaaS platforms.',
+    title: 'Execution and Support',
+    description: 'Deliver the agreed work, review progress and support ongoing improvements.',
     isFeatured: false,
     features: [
-      { id: 'architecture', text: 'SaaS Architecture Consulting', isActive: true },
+      { id: 'architecture', text: 'Agile implementation and testing', isActive: true },
       { id: 'sso-auth', text: 'SSO & Multi-Tenant Auth', isActive: true },
       { id: 'analytics', text: 'Real-Time Analytics Dashboards', isActive: true },
       { id: 'performance', text: 'Performance & Migration', isActive: true },
@@ -64,13 +64,13 @@ const Pricing = () => {
       <div className="main-container space-y-[70px]">
         <div className="flex flex-col items-center text-center">
           <RevealAnimation delay={0.1}>
-            <span className="badge badge-yellow-v2 mb-5">SaaS Engineering Pricing</span>
+            <span className="badge badge-yellow-v2 mb-5">Project Engagement</span>
           </RevealAnimation>
           <RevealAnimation delay={0.2}>
-            <h2 className="mx-auto mb-8 max-w-[750px]">SaaS Development & AI Engineering Pricing</h2>
+            <h2 className="mx-auto mb-8 max-w-[750px]">Start with a clear, practical plan.</h2>
           </RevealAnimation>
           <p className="mx-auto max-w-[872px]">
-            Transparent fixed-price proposals for bespoke SaaS development, AI integration, and platform scale engineering. From MVP through to enterprise growth, every engagement is scoped, priced, and shipped against clear deliverables.
+            Every engagement is shaped around the client's actual requirements. Scope, deliverables, milestones and pricing are discussed clearly before execution begins.
           </p>
         </div>
         <div className="relative">
@@ -82,9 +82,9 @@ const Pricing = () => {
                     'flex flex-col flex-1 rounded-[20px] max-lg:w-full',
                     card.isFeatured
                       ? "bg-[url('/images/ns-img-25.png')] bg-cover bg-center bg-no-repeat p-2.5"
-                      : 'bg-background-3 dark:bg-background-7 w-full p-8',
+                      : 'bg-background-3  w-full p-8',
                   )}>
-                  <div className={cn('flex flex-col flex-1 justify-between', card.isFeatured && 'rounded-xl bg-white p-8 dark:bg-black')}>
+                  <div className={cn('flex flex-col flex-1 justify-between', card.isFeatured && 'rounded-xl bg-white p-8 ')}>
                     <div>
                       <h3 className={cn('text-heading-5 font-normal', card.isFeatured ? 'mb-2.5' : 'mb-2')}>
                         {card.title}
@@ -94,10 +94,10 @@ const Pricing = () => {
                       <ul className="relative list-none space-y-2.5 mb-8">
                         {card.features.map((feature) => (
                           <li key={feature.id} className="flex items-center gap-2.5">
-                            <span className={cn('size-5 rounded-full flex items-center justify-center', feature.isActive ? 'bg-secondary dark:bg-accent' : 'dark:bg-background-9 bg-white')}>
-                              <CheckIcon className={cn(feature.isActive ? 'dark:fill-secondary fill-white' : 'fill-secondary/60 dark:fill-accent/60')} />
+                            <span className={cn('size-5 rounded-full flex items-center justify-center', feature.isActive ? 'bg-secondary ' : ' bg-white')}>
+                              <CheckIcon className={cn(feature.isActive ? ' fill-white' : 'fill-secondary/60 ')} />
                             </span>
-                            <span className={cn('text-tagline-1 font-normal', feature.isActive ? 'text-secondary dark:text-accent' : 'text-secondary/60 dark:text-accent/60')}>
+                            <span className={cn('text-tagline-1 font-normal', feature.isActive ? 'text-secondary ' : 'text-muted-foreground')}>
                               {feature.text}
                             </span>
                           </li>
@@ -110,10 +110,10 @@ const Pricing = () => {
                       className={cn(
                         'btn btn-md block w-full text-center first-letter:uppercase before:content-none mt-auto',
                         card.isFeatured
-                          ? 'btn-secondary dark:btn-accent hover:btn-primary'
-                          : 'btn-white dark:btn-white-dark hover:btn-secondary dark:hover:btn-accent',
+                          ? 'btn-secondary  hover:btn-primary'
+                          : 'btn-white  hover:btn-secondary ',
                       )}>
-                      Request a Quote
+                      Discuss a Project
                     </Link>
                   </div>
                 </div>

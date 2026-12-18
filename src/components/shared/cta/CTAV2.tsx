@@ -42,7 +42,7 @@ const CTAV2 = ({
                 <LinkButton
                   href="/contact-us"
                   className={cn(
-                    'btn btn-primary hover:btn-white-dark dark:hover:btn-white btn-md block w-full md:w-auto md:inline-block text-center mx-auto md:mx-0 text-tagline-2',
+                    'btn btn-primary hover:btn-secondary btn-md block w-full md:w-auto md:inline-block text-center mx-auto md:mx-0 text-tagline-2',
                     btnClass,
                   )}>
                   {ctaBtnText}

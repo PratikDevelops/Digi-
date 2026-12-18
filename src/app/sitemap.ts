@@ -1,64 +1,33 @@
 import { MetadataRoute } from 'next';
+import { getAllProjects } from '@/data/projects';
+import { servicesData } from '@/data/services-data';
+import { SITE_URL } from '@/lib/seo';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://www.vergentos.com';
-  
-  // Static pages
-  const staticPages = [
-    '',
-    '/about',
-    '/services',
-    '/blog',
-    '/case-study',
-    '/contact-us',
-    '/faq',
-    '/process',
-    '/signup',
-    '/support',
-    '/legal',
-    '/privacy-policy',
-    '/terms-conditions',
+  const pages: Array<{ path: string; priority: number }> = [
+    { path: '/', priority: 1 },
+    { path: '/about', priority: 0.8 },
+    { path: '/services', priority: 0.9 },
+    { path: '/process', priority: 0.7 },
+    { path: '/faq', priority: 0.6 },
+    { path: '/contact-us', priority: 0.8 },
+    { path: '/privacy-policy', priority: 0.3 },
+    { path: '/terms', priority: 0.3 },
+    { path: '/projects', priority: 0.8 },
+    ...servicesData.map((service) => ({
+      path: `/services/${service.slug}`,
+      priority: 0.9,
+    })),
+    ...getAllProjects().map((project) => ({
+      path: `/projects/${project.slug}`,
+      priority: 0.8,
+    })),
   ];
 
-  // Service pages
-  const servicePages = [
-    '/services/next-js-react-development',
-    '/services/ai-implementation',
-    '/services/sage-50-api-integration',
-    '/services/sage-50-sync',
-    '/services/performance-monitoring',
-    '/services/api-engineering',
-    '/services/secure-uk-hosting',
-    '/services/bespoke-cms',
-    '/services/ecommerce-platforms',
-  ];
-
-  // Blog posts
-  const blogPosts = [
-    '/blog/will-ai-take-over-web-development',
-    '/blog/tips-protect-website-from-hackers',
-    '/blog/why-businesses-should-invest-in-crm-software',
-    '/blog/ai-voice-agents-future-of-uk-business-sales',
-    '/blog/seo-is-dead-ai-changed-the-rules',
-    '/blog/why-we-built-vergentos-on-nextjs',
-  ];
-
-  // Case studies
-  const caseStudies = [
-    '/case-study/ai-sales-voice-dashboard',
-    '/case-study/ai-sales-voice-marketing-site',
-    '/case-study/enterprise-cms-platform',
-    '/case-study/investment-screener-fintech-dashboard',
-    '/case-study/ux-master-chief-website-builder',
-    '/case-study/uxmc-wizard-ai-site-generator',
-  ];
-
-  const allPages = [...staticPages, ...servicePages, ...blogPosts, ...caseStudies];
-
-  return allPages.map((page) => ({
-    url: `${baseUrl}${page}`,
+  return pages.map(({ path, priority }) => ({
+    url: `${SITE_URL}${path}`,
     lastModified: new Date(),
-    changeFrequency: page === '' ? 'weekly' : 'monthly',
-    priority: page === '' ? 1 : page.startsWith('/services') ? 0.9 : 0.8,
+    changeFrequency: path === '/' ? 'weekly' : 'monthly',
+    priority,
   }));
 }

@@ -2,30 +2,33 @@ import { FooterData } from '@/interface';
 
 export const footerLinks: FooterData[] = [
   {
-    title: 'SaaS Services',
+    title: 'Services',
     links: [
-      { label: 'SaaS MVP Development', href: '/services/saas-mvp-development' },
-      { label: 'Next.js SaaS Development', href: '/services/nextjs-react' },
-      { label: 'AI Integration for SaaS', href: '/services/ai-implementation' },
-      { label: 'SaaS Dashboard Design', href: '/services/ui-ux-design' },
+      { label: 'Website Design and Development', href: '/services/website-design-development' },
+      { label: 'Mobile and Application Development', href: '/services/mobile-app-development' },
+      { label: 'UI/UX Design', href: '/services/ui-ux-design' },
+      { label: 'Graphic Design and Branding', href: '/services/graphic-design-branding' },
     ],
   },
   {
-    title: 'Specialist Engineering',
+    title: 'Growth',
     links: [
-      { label: 'AI Agent Development', href: '/services/ai-agent-development' },
-      { label: 'Vector Databases & RAG', href: '/services/vector-database-rag' },
-      { label: 'Stripe & Billing Integration', href: '/services/stripe-billing-integration' },
-      { label: 'SaaS Authentication Systems', href: '/services/saas-authentication-systems' },
+      { label: 'SEO', href: '/services/seo' },
+      { label: 'Social Media Marketing', href: '/services/social-media-marketing' },
+      { label: 'Paid Advertising', href: '/services/paid-advertising-performance-marketing' },
+      { label: 'Video Production and Editing', href: '/services/video-production-editing' },
     ],
   },
   {
-    title: 'Strategy & Insights',
+    title: 'Company',
     links: [
-      { label: 'SaaS Architecture Consulting', href: '/services/saas-architecture-consulting' },
-      { label: 'Our Process', href: '/process' },
-      { label: 'Case Studies', href: '/case-study' },
-      { label: 'FAQs', href: '/faq' },
+      { label: 'About', href: '/about' },
+      { label: 'Projects', href: '/projects' },
+      { label: 'Our Approach', href: '/process' },
+      { label: 'Contact', href: '/contact-us' },
+      { label: 'Business Automation', href: '/services/business-automation' },
+      { label: 'Privacy Policy', href: '/privacy-policy' },
+      { label: 'Terms of Use', href: '/terms' },
     ],
   },
 ];

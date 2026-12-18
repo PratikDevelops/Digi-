@@ -7,16 +7,16 @@ import Image from 'next/image';
 
 export const metadata: Metadata = {
   ...defaultMetadata,
-  title: '404 - Page Not Found | Vergentos',
+  title: '404 - Page Not Found | Digi InFusion',
 };
 
 const page = () => {
   return (
-    <main className="bg-background-2 dark:bg-background-5">
+    <main className="bg-background-2 ">
       <section className="section-reveal pt-28 pb-20 md:pt-36 md:pb-28 lg:pt-44 lg:pb-40 xl:pt-60 xl:pb-52">
         <div className="main-container">
           <RevealAnimation delay={0.1}>
-            <div className="bg-background-3 dark:bg-background-5 dark:border-background-9 relative flex flex-col items-center justify-center overflow-hidden rounded-4xl border-[10px] border-white py-10 pr-2.5 text-center md:py-20 lg:py-[100px]">
+            <div className="bg-background-3 relative flex flex-col items-center justify-center overflow-hidden rounded-4xl border-[10px] border-accent py-10 pr-2.5 text-center md:py-20 lg:py-[100px]">
               <RevealAnimation delay={0.2} direction="right" offset={200}>
                 <figure className="hero-gradient-2 pointer-events-none absolute -top-[45%] -right-[68%] -z-0 h-full w-full -rotate-[68deg] opacity-70 select-none sm:-top-[65%] sm:-right-[48%]">
                   <Image src={gradientBg} alt="gradient" className="rotate-180" />
@@ -38,7 +38,7 @@ const page = () => {
               </RevealAnimation>
               <RevealAnimation delay={0.6} instant>
                 <div>
-                  <LinkButton href="/" className="btn btn-lg btn-primary hover:btn-secondary dark:hover:btn-accent">
+                  <LinkButton href="/" className="btn btn-lg btn-primary hover:btn-secondary ">
                     Go to Home
                   </LinkButton>
                 </div>

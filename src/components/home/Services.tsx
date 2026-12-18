@@ -1,101 +1,189 @@
+﻿
 import Link from 'next/link';
 import RevealAnimation from '../animation/RevealAnimation';
 import LinkButton from '../ui/button/LinkButton';
 
 const Services = () => {
   return (
-    <section className="bg-[url('/images/ns-img-169.webp')] bg-cover bg-top bg-no-repeat pt-16 pb-16 md:pt-20 md:pb-20 lg:pt-[90px] lg:pb-[90px] xl:pt-[100px] xl:pb-[100px]">
+    <section className="relative overflow-hidden bg-bg bg-cover bg-top bg-no-repeat py-20 md:py-24 lg:py-28">
       <div className="main-container">
-        <div className="mx-auto mb-14 max-w-[750px] space-y-5 text-center">
+
+        {/* Section Heading */}
+        <div className="mx-auto mb-16 max-w-[750px] space-y-5 text-center">
+
           <RevealAnimation delay={0.2}>
-            <span className="badge badge-green">SaaS & AI Engineering</span>
+            <span className="badge badge-green">
+              What We Do
+            </span>
           </RevealAnimation>
-          <div>
-            <RevealAnimation delay={0.3}>
-              <h2 className="mb-3">SaaS engineering, end to end.</h2>
-            </RevealAnimation>
-            <RevealAnimation delay={0.4}>
-              <p className="mx-auto max-w-[600px] text-[#6b7280] dark:text-[#9ca3af]">
-                We build production-grade SaaS platforms, AI agents, and dashboards for ambitious founders ready to scale beyond no-code limits.
-              </p>
-            </RevealAnimation>
-          </div>
+
+          <RevealAnimation delay={0.3}>
+            <h2 className="text-heading-3 md:text-heading-2">
+              Everything your brand needs to grow digitally.
+            </h2>
+          </RevealAnimation>
+
+          <RevealAnimation delay={0.4}>
+            <p className="mx-auto max-w-[600px] text-muted-foreground">
+              From the first idea to the final experience, we bring strategy,
+              creativity and technology together to build meaningful digital
+              solutions.
+            </p>
+          </RevealAnimation>
+
         </div>
 
-        {/* Service Pillars */}
-        <div className="mx-auto mb-10 grid max-w-[1010px] grid-cols-12 gap-8 lg:mb-18">
-          <RevealAnimation delay={0.5} className="col-span-12 md:col-span-6 lg:col-span-7">
-            <Link href="/services/saas-mvp-development" className="group block h-full">
-              <div className="dark:bg-background-6 h-full space-y-6 rounded-[20px] bg-white p-8 sm:min-h-[288px] transition-all duration-300 hover:shadow-xl">
-                <div className="w-full">
-                  <span className="ns-shape-8 text-secondary dark:text-accent text-[52px]" />
+        {/* Services Grid */}
+        <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-12">
+
+          {/* Service 01 */}
+          <RevealAnimation delay={0.3} className="lg:col-span-7">
+            <Link
+              href="/services/website-design-development"
+              className="group block h-full focus-visible:outline-3 focus-visible:outline-ring"
+            >
+              <div className="relative flex h-full min-h-[300px] flex-col justify-between overflow-hidden rounded-[20px] bg-white p-7 transition-all duration-300 hover:shadow-xl sm:p-10">
+
+                <div className="flex items-start justify-between">
+                  <span className="text-sm text-muted-foreground">01 / 04</span>
+                  <span className="ns-shape-8 text-[48px] text-secondary transition-transform duration-300 group-hover:rotate-12" />
                 </div>
-                <div className="space-y-2">
-                  <h3 className="text-heading-5 max-sm:text-heading-6 group-hover:text-primary-500 transition-colors">SaaS MVP Development</h3>
-                  <p className="max-w-[430px] text-[#6b7280] dark:text-[#9ca3af]">
-                    Production-ready SaaS MVPs with proper auth, billing, and infrastructure foundations. Validate fast, scale clean, never rebuild.
+
+                <div className="mt-12 space-y-4">
+                  <h3 className="text-heading-5 transition-colors duration-300 group-hover:text-primary-500 sm:text-heading-4">
+                    Website Design & Development
+                  </h3>
+
+                  <p className="max-w-[450px] text-muted-foreground">
+                    High-performance websites, e-commerce stores and digital
+                    experiences designed to turn visitors into customers.
                   </p>
+
+                  <span className="inline-flex items-center gap-2 pt-2 text-sm font-semibold text-secondary transition-all duration-300 group-hover:gap-4">
+                    Explore service <span>↗</span>
+                  </span>
                 </div>
+
               </div>
             </Link>
           </RevealAnimation>
 
-          <RevealAnimation delay={0.6} className="col-span-12 md:col-span-6 lg:col-span-5">
-            <Link href="/services/ai-agent-development" className="group block h-full">
-              <div className="dark:bg-background-6 h-full space-y-6 rounded-[20px] bg-white p-8 sm:min-h-[288px] transition-all duration-300 hover:shadow-xl">
-                <div className="w-full">
-                  <span className="ns-shape-35 text-secondary dark:text-accent text-[52px]" />
+          {/* Service 02 */}
+          <RevealAnimation delay={0.4} className="lg:col-span-5">
+            <Link
+              href="/services/mobile-app-development"
+              className="group block h-full focus-visible:outline-3 focus-visible:outline-ring"
+            >
+              <div className="relative flex h-full min-h-[300px] flex-col justify-between overflow-hidden rounded-[20px] bg-white p-7 transition-all duration-300 hover:shadow-xl sm:p-10">
+
+                <div className="flex items-start justify-between">
+                  <span className="text-sm text-muted-foreground">02 / 04</span>
+                  <span className="ns-shape-35 text-[48px] text-secondary transition-transform duration-300 group-hover:rotate-12" />
                 </div>
-                <div className="space-y-2">
-                  <h3 className="text-heading-5 max-sm:text-heading-6 group-hover:text-primary-500 transition-colors">AI Agent Development</h3>
-                  <p className="text-[#6b7280] dark:text-[#9ca3af]">Production AI agents with tool use, memory, and evaluation pipelines. Beyond chatbot demos to genuinely automated workflows.</p>
+
+                <div className="mt-12 space-y-4">
+                  <h3 className="text-heading-5 transition-colors duration-300 group-hover:text-primary-500 sm:text-heading-4">
+                    Application Development
+                  </h3>
+
+                  <p className="text-muted-foreground">
+                    Custom web applications, mobile apps, portals and business
+                    software built around your needs.
+                  </p>
+
+                  <span className="inline-flex items-center gap-2 pt-2 text-sm font-semibold text-secondary transition-all duration-300 group-hover:gap-4">
+                    Explore service <span>↗</span>
+                  </span>
                 </div>
+
               </div>
             </Link>
           </RevealAnimation>
 
-          <RevealAnimation delay={0.7} className="col-span-12 md:col-span-6 lg:col-span-5">
-            <Link href="/services/ui-ux-design" className="group block h-full">
-              <div className="dark:bg-background-6 h-full space-y-6 rounded-[20px] bg-white p-8 sm:min-h-[288px] transition-all duration-300 hover:shadow-xl">
-                <div className="w-full">
-                  <span className="ns-shape-41 text-secondary dark:text-accent text-[52px]" />
+          {/* Service 03 */}
+          <RevealAnimation delay={0.5} className="lg:col-span-5">
+            <Link
+              href="/services/ui-ux-design"
+              className="group block h-full focus-visible:outline-3 focus-visible:outline-ring"
+            >
+              <div className="relative flex h-full min-h-[300px] flex-col justify-between overflow-hidden rounded-[20px] bg-white p-7 transition-all duration-300 hover:shadow-xl sm:p-10">
+
+                <div className="flex items-start justify-between">
+                  <span className="text-sm text-muted-foreground">03 / 04</span>
+                  <span className="ns-shape-41 text-[48px] text-secondary transition-transform duration-300 group-hover:rotate-12" />
                 </div>
-                <div className="space-y-2">
-                  <h3 className="text-heading-5 max-sm:text-heading-6 group-hover:text-primary-500 transition-colors">SaaS Dashboard Design</h3>
-                  <p className="max-w-[430px] text-[#6b7280] dark:text-[#9ca3af]">
-                    Beautiful, fast, data-dense dashboards engineered for activation and daily-use habit. Design systems built to scale with your roadmap.
+
+                <div className="mt-12 space-y-4">
+                  <h3 className="text-heading-5 transition-colors duration-300 group-hover:text-primary-500 sm:text-heading-4">
+                    UI/UX Design & Branding
+                  </h3>
+
+                  <p className="text-muted-foreground">
+                    Memorable brand identities, intuitive interfaces and
+                    creative designs that connect with your audience.
                   </p>
+
+                  <span className="inline-flex items-center gap-2 pt-2 text-sm font-semibold text-secondary transition-all duration-300 group-hover:gap-4">
+                    Explore service <span>↗</span>
+                  </span>
                 </div>
+
               </div>
             </Link>
           </RevealAnimation>
 
-          <RevealAnimation delay={0.8} className="col-span-12 md:col-span-6 lg:col-span-7">
-            <Link href="/services/saas-architecture-consulting" className="group block h-full">
-              <div className="dark:bg-background-6 h-full space-y-6 rounded-[20px] bg-white p-8 sm:min-h-[288px] transition-all duration-300 hover:shadow-xl">
-                <div className="w-full">
-                  <span className="ns-shape-19 text-secondary dark:text-accent text-[52px]" />
+          {/* Service 04 */}
+          <RevealAnimation delay={0.6} className="lg:col-span-7">
+            <Link
+              href="/services/seo"
+              className="group block h-full focus-visible:outline-3 focus-visible:outline-ring"
+            >
+              <div className="relative flex h-full min-h-[300px] flex-col justify-between overflow-hidden rounded-[20px] bg-white p-7 transition-all duration-300 hover:shadow-xl sm:p-10">
+
+                <div className="flex items-start justify-between">
+                  <span className="text-sm text-muted-foreground">04 / 04</span>
+                  <span className="ns-shape-19 text-[48px] text-secondary transition-transform duration-300 group-hover:rotate-12" />
                 </div>
-                <div className="space-y-2">
-                  <h3 className="text-heading-5 max-sm:text-heading-6 group-hover:text-primary-500 transition-colors">SaaS Architecture Consulting</h3>
-                  <p className="max-w-[430px] text-[#6b7280] dark:text-[#9ca3af]">
-                    Strategic technical guidance for founders and CTOs. Tenancy models, scaling roadmaps, and cost engineering for SaaS that compounds.
+
+                <div className="mt-12 space-y-4">
+                  <h3 className="text-heading-5 transition-colors duration-300 group-hover:text-primary-500 sm:text-heading-4">
+                    Digital Marketing & Growth
+                  </h3>
+
+                  <p className="max-w-[450px] text-muted-foreground">
+                    SEO, paid advertising, social media management and video
+                    content that help brands reach and engage more customers.
                   </p>
+
+                  <span className="inline-flex items-center gap-2 pt-2 text-sm font-semibold text-secondary transition-all duration-300 group-hover:gap-4">
+                    Explore service <span>↗</span>
+                  </span>
                 </div>
+
               </div>
             </Link>
           </RevealAnimation>
+
         </div>
 
-        <RevealAnimation delay={0.9}>
-          <div className="flex items-center justify-center">
+        {/* Bottom CTA */}
+        <RevealAnimation delay={0.7}>
+          <div className="mt-12 flex flex-col items-center justify-between gap-6 border-t border-stroke-1 pt-8 sm:flex-row">
+
+            <p className="text-muted-foreground">
+              Looking for something specific? We have more ways to help.
+            </p>
+
             <LinkButton
               href="/services"
-              className="btn btn-secondary hover:btn-primary dark:btn-transparent dark:border-primary-50 btn-md mx-auto w-[85%] md:w-auto">
-              Explore All Services
+              className="btn btn-secondary hover:btn-primary btn-md w-full sm:w-auto"
+            >
+              Explore all services
             </LinkButton>
+
           </div>
         </RevealAnimation>
+
       </div>
     </section>
   );

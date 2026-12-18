@@ -1,3 +1,4 @@
+
 import css3 from '@public/images/icons/css3.svg';
 import figma from '@public/images/icons/figma.svg';
 import google from '@public/images/icons/google.svg';
@@ -11,238 +12,144 @@ import react from '@public/images/icons/react.svg';
 import tailwind from '@public/images/icons/tailwind.svg';
 import typescript from '@public/images/icons/typescript.svg';
 import vercel from '@public/images/icons/vercel.svg';
+
 import Image from 'next/image';
 import RevealAnimation from '../animation/RevealAnimation';
 import LinkButton from '../ui/button/LinkButton';
+
+const technologies = [
+  { name: 'Next.js', icon: nextjs },
+  { name: 'React', icon: react },
+  { name: 'TypeScript', icon: typescript },
+  { name: 'Python', icon: python },
+  { name: 'Tailwind CSS', icon: tailwind },
+  { name: 'HTML5', icon: html5 },
+  { name: 'CSS3', icon: css3 },
+  { name: 'Vercel', icon: vercel },
+  { name: 'Node.js', icon: nodejs },
+  { name: 'JavaScript', icon: javascript },
+  { name: 'Google', icon: google },
+  { name: 'jQuery', icon: jquery },
+  { name: 'Figma', icon: figma },
+];
 
 const Integration = () => {
   return (
     <section className="pt-32 pb-20 sm:pt-36 md:pt-42 md:pb-28 lg:pb-44 xl:pt-[180px] xl:pb-[200px]">
       <RevealAnimation delay={0.1} offset={80}>
-        <div className="dark:bg-background-6 relative z-10 mx-auto w-[95%] rounded-4xl bg-white px-10 py-[70px] md:min-h-[740px] md:px-[75px] 2xl:max-w-[1440px]">
-          <div className="relative z-10 mx-auto w-fit max-w-[410px] text-center lg:mt-20">
-            <RevealAnimation delay={0.2}>
-              <h2 className="mb-3">
-                Modern SaaS Engineering Stack<br className="hidden lg:block" /> for Production Workloads
-              </h2>
-            </RevealAnimation>
-            <RevealAnimation delay={0.3}>
-              <p className="mb-14">
-                We engineer SaaS platforms on a battle-tested modern stack. Next.js, TypeScript, Postgres, and edge deployment, integrated with Stripe billing, OpenAI and Anthropic APIs, vector databases, and the AI tooling your product depends on.
-              </p>
-            </RevealAnimation>
-            <RevealAnimation delay={0.4}>
-              <div>
-                <LinkButton
-                  href="/contact-us"
-                  className="btn btn-secondary btn-md hover:btn-primary dark:btn-accent inline-block">
-                  See it in Action
-                </LinkButton>
-              </div>
-            </RevealAnimation>
-          </div>
-          {/* Left side icons */}
-          <div className="bottom-0 left-5 hidden lg:absolute lg:top-0 lg:bottom-auto lg:left-10 lg:block lg:w-1/2 lg:max-w-[400px] xl:left-20 2xl:left-0 2xl:max-w-[582px]">
-            <div className="relative flex h-full flex-row flex-wrap gap-5 py-10 lg:flex-col lg:gap-[40px] lg:py-[70px] 2xl:pl-[70px]">
-              <RevealAnimation delay={0.4}>
-                <div className="flex gap-5 lg:ml-[60px] lg:gap-8 xl:ml-[100px] xl:gap-[75px]">
-                  <figure className="bg-background-2 dark:bg-background-7 flex size-[100px] items-center justify-center rounded-full 2xl:size-[120px]">
-                    <div className="dark:bg-background-8 size-[80px] rounded-full bg-white p-6 2xl:size-[100px]">
-                      <Image src={nextjs} className="size-full dark:invert" alt="Next.js" />
-                    </div>
-                  </figure>
-                </div>
-              </RevealAnimation>
-              <RevealAnimation delay={0.5}>
-                <div className="flex gap-5 lg:gap-8 lg:self-start xl:gap-[75px]">
-                  <figure className="bg-background-2 dark:bg-background-7 flex size-[100px] items-center justify-center rounded-full 2xl:size-[120px]">
-                    <div className="dark:bg-background-8 size-[80px] rounded-full bg-white p-6 2xl:size-[100px]">
-                      <Image src={react} className="size-full" alt="React" />
-                    </div>
-                  </figure>
-                  <figure className="bg-background-2 dark:bg-background-7 flex size-[100px] items-center justify-center rounded-full 2xl:size-[120px]">
-                    <div className="dark:bg-background-8 size-[80px] rounded-full bg-white p-6 2xl:size-[100px]">
-                      <Image src={typescript} className="size-full" alt="TypeScript" />
-                    </div>
-                  </figure>
-                </div>
-              </RevealAnimation>
-              <RevealAnimation delay={0.6}>
-                <div className="flex gap-5 lg:ml-[60px] lg:gap-8 xl:ml-[100px] xl:gap-[75px]">
-                  <figure className="bg-background-2 dark:bg-background-7 flex size-[100px] items-center justify-center rounded-full 2xl:size-[120px]">
-                    <div className="dark:bg-background-8 size-[80px] rounded-full bg-white p-6 2xl:size-[100px]">
-                      <Image src={python} className="size-full" alt="Python" />
-                    </div>
-                  </figure>
-                  <figure className="bg-background-2 dark:bg-background-7 flex size-[100px] items-center justify-center rounded-full 2xl:size-[120px]">
-                    <div className="dark:bg-background-8 size-[80px] rounded-full bg-white p-6 2xl:size-[100px]">
-                      <Image src={tailwind} className="size-full" alt="Tailwind CSS" />
-                    </div>
-                  </figure>
-                </div>
-              </RevealAnimation>
-              <RevealAnimation delay={0.7}>
-                <div className="flex gap-5 lg:ml-[100px] lg:gap-8 xl:ml-[185px] xl:gap-[75px]">
-                  <figure className="bg-background-2 dark:bg-background-7 flex size-[100px] items-center justify-center rounded-full 2xl:size-[120px]">
-                    <div className="dark:bg-background-8 size-[80px] rounded-full bg-white p-6 2xl:size-[100px]">
-                      <Image src={html5} className="size-full" alt="HTML5" />
-                    </div>
-                  </figure>
-                  <figure className="bg-background-2 dark:bg-background-7 flex size-[100px] items-center justify-center rounded-full 2xl:size-[120px]">
-                    <div className="dark:bg-background-8 size-[80px] rounded-full bg-white p-6 2xl:size-[100px]">
-                      <Image src={css3} className="size-full" alt="CSS3" />
-                    </div>
-                  </figure>
-                </div>
-              </RevealAnimation>
+        <div className="relative z-10 mx-auto w-[95%] overflow-hidden rounded-4xl bg-white px-6 py-16 sm:px-10 md:min-h-[740px] md:px-[75px] md:py-[70px] 2xl:max-w-[1440px]">
+
+          {/* Left floating technologies */}
+          <div className="pointer-events-none absolute inset-y-0 left-0 hidden w-[32%] lg:block">
+            <div className="absolute left-[18%] top-[13%] animate-[float_5s_ease-in-out_infinite]">
+              <Image src={nextjs} alt="Next.js" width={68} height={68} />
             </div>
-          </div>
-          {/* Right side icons */}
-          <div className="right-5 bottom-0 hidden lg:absolute lg:top-0 lg:right-10 lg:bottom-auto lg:block lg:w-1/2 lg:max-w-[400px] xl:right-28 2xl:right-0 2xl:max-w-[582px]">
-            <div className="relative flex h-full flex-row flex-wrap gap-5 py-10 lg:flex-col lg:gap-[40px] lg:py-[70px] 2xl:pr-[70px]">
-              <RevealAnimation delay={0.4}>
-                <div className="flex lg:mr-[60px] lg:self-end xl:mr-[100px]">
-                  <figure className="bg-background-2 dark:bg-background-7 flex size-[100px] items-center justify-center rounded-full 2xl:size-[120px]">
-                    <div className="dark:bg-background-8 size-[80px] rounded-full bg-white p-6 2xl:size-[100px]">
-                      <Image src={vercel} className="size-full dark:invert" alt="Vercel" />
-                    </div>
-                  </figure>
-                </div>
-              </RevealAnimation>
-              <RevealAnimation delay={0.5}>
-                <div className="flex gap-8 lg:gap-[50px] lg:self-end xl:gap-[75px]">
-                  <figure className="bg-background-2 dark:bg-background-7 flex size-[100px] items-center justify-center rounded-full 2xl:size-[120px]">
-                    <div className="dark:bg-background-8 size-[80px] rounded-full bg-white p-6 2xl:size-[100px]">
-                      <Image src={nodejs} className="size-full" alt="Node.js" />
-                    </div>
-                  </figure>
-                  <figure className="bg-background-2 dark:bg-background-7 flex size-[100px] items-center justify-center rounded-full 2xl:size-[120px]">
-                    <div className="dark:bg-background-8 size-[80px] rounded-full bg-white p-6 2xl:size-[100px]">
-                      <Image src={javascript} className="size-full" alt="JavaScript" />
-                    </div>
-                  </figure>
-                </div>
-              </RevealAnimation>
-              <RevealAnimation delay={0.6}>
-                <div className="flex gap-8 lg:mr-[60px] lg:gap-[50px] lg:self-end xl:mr-[100px] xl:gap-[75px]">
-                  <figure className="bg-background-2 dark:bg-background-7 flex size-[100px] items-center justify-center rounded-full 2xl:size-[120px]">
-                    <div className="dark:bg-background-8 size-[80px] rounded-full bg-white p-6 2xl:size-[100px]">
-                      <Image src={google} className="size-full" alt="Google" />
-                    </div>
-                  </figure>
-                  <figure className="bg-background-2 dark:bg-background-7 flex size-[100px] items-center justify-center rounded-full 2xl:size-[120px]">
-                    <div className="dark:bg-background-8 size-[80px] rounded-full bg-white p-6 2xl:size-[100px]">
-                      <Image src={jquery} className="size-full" alt="jQuery" />
-                    </div>
-                  </figure>
-                </div>
-              </RevealAnimation>
-              <RevealAnimation delay={0.7}>
-                <div className="flex gap-8 self-end lg:mr-[100px] lg:gap-[50px] xl:mr-[185px] xl:gap-[75px]">
-                  <figure className="bg-background-2 dark:bg-background-7 flex size-[100px] items-center justify-center rounded-full 2xl:size-[120px]">
-                    <div className="dark:bg-background-8 size-[80px] rounded-full bg-white p-6 2xl:size-[100px]">
-                      <Image src={figma} className="size-full" alt="Figma" />
-                    </div>
-                  </figure>
-                </div>
-              </RevealAnimation>
+
+            <div className="absolute left-[48%] top-[25%] animate-[float_6s_ease-in-out_infinite]" style={{ animationDelay: '0.5s' }}>
+              <Image src={react} alt="React" width={76} height={76} />
+            </div>
+
+            <div className="absolute left-[13%] top-[43%] animate-[float_5s_ease-in-out_infinite]" style={{ animationDelay: '1s' }}>
+              <Image src={python} alt="Python" width={65} height={65} />
+            </div>
+
+            <div className="absolute left-[42%] top-[59%] animate-[float_7s_ease-in-out_infinite]">
+              <Image src={html5} alt="HTML5" width={60} height={60} />
+            </div>
+
+            <div className="absolute left-[17%] top-[77%] animate-[float_6s_ease-in-out_infinite]" style={{ animationDelay: '1.5s' }}>
+              <Image src={typescript} alt="TypeScript" width={66} height={66} />
+            </div>
+
+            <div className="absolute left-[65%] top-[82%] animate-[float_5s_ease-in-out_infinite]">
+              <Image src={figma} alt="Figma" width={55} height={55} />
             </div>
           </div>
 
-          {/* Mobile view */}
-          <div className="integration-list-1 mt-8 flex flex-wrap items-center justify-center gap-4 px-6 sm:px-10 md:mt-20 lg:hidden">
-            <RevealAnimation delay={0.4}>
-              <figure className="bg-background-2 dark:bg-background-7 flex size-14 items-center justify-center rounded-full sm:size-[75px]">
-                <div className="dark:bg-background-6 size-10 rounded-full bg-white p-2 sm:size-[60px]">
-                  <Image src={nextjs} className="size-full dark:invert" alt="Next.js" />
-                </div>
-              </figure>
-            </RevealAnimation>
-            <RevealAnimation delay={0.4}>
-              <figure className="bg-background-2 dark:bg-background-7 flex size-14 items-center justify-center rounded-full sm:size-[75px]">
-                <div className="dark:bg-background-6 size-10 rounded-full bg-white p-2 sm:size-[60px]">
-                  <Image src={react} className="size-full" alt="React" />
-                </div>
-              </figure>
-            </RevealAnimation>
-            <RevealAnimation delay={0.4}>
-              <figure className="bg-background-2 dark:bg-background-7 flex size-14 items-center justify-center rounded-full sm:size-[75px]">
-                <div className="dark:bg-background-6 size-10 rounded-full bg-white p-2 sm:size-[60px]">
-                  <Image src={typescript} className="size-full" alt="TypeScript" />
-                </div>
-              </figure>
-            </RevealAnimation>
-            <RevealAnimation delay={0.4}>
-              <figure className="bg-background-2 dark:bg-background-7 flex size-14 items-center justify-center rounded-full sm:size-[75px]">
-                <div className="dark:bg-background-6 size-10 rounded-full bg-white p-2 sm:size-[60px]">
-                  <Image src={python} className="size-full" alt="Python" />
-                </div>
-              </figure>
-            </RevealAnimation>
-            <RevealAnimation delay={0.5}>
-              <figure className="bg-background-2 dark:bg-background-7 flex size-14 items-center justify-center rounded-full sm:size-[75px]">
-                <div className="dark:bg-background-6 size-10 rounded-full bg-white p-2 sm:size-[60px]">
-                  <Image src={tailwind} className="size-full" alt="Tailwind CSS" />
-                </div>
-              </figure>
-            </RevealAnimation>
-            <RevealAnimation delay={0.5}>
-              <figure className="bg-background-2 dark:bg-background-7 flex size-14 items-center justify-center rounded-full sm:size-[75px]">
-                <div className="dark:bg-background-6 size-10 rounded-full bg-white p-2 sm:size-[60px]">
-                  <Image src={html5} className="size-full" alt="HTML5" />
-                </div>
-              </figure>
-            </RevealAnimation>
-            <RevealAnimation delay={0.5}>
-              <figure className="bg-background-2 dark:bg-background-7 flex size-14 items-center justify-center rounded-full sm:size-[75px]">
-                <div className="dark:bg-background-6 size-10 rounded-full bg-white p-2 sm:size-[60px]">
-                  <Image src={css3} className="size-full" alt="CSS3" />
-                </div>
-              </figure>
-            </RevealAnimation>
-            <RevealAnimation delay={0.5}>
-              <figure className="bg-background-2 dark:bg-background-7 flex size-14 items-center justify-center rounded-full sm:size-[75px]">
-                <div className="dark:bg-background-6 size-10 rounded-full bg-white p-2 sm:size-[60px]">
-                  <Image src={vercel} className="size-full dark:invert" alt="Vercel" />
-                </div>
-              </figure>
-            </RevealAnimation>
-            <RevealAnimation delay={0.6}>
-              <figure className="bg-background-2 dark:bg-background-7 flex size-14 items-center justify-center rounded-full sm:size-[75px]">
-                <div className="dark:bg-background-6 size-10 rounded-full bg-white p-2 sm:size-[60px]">
-                  <Image src={nodejs} className="size-full" alt="Node.js" />
-                </div>
-              </figure>
-            </RevealAnimation>
-            <RevealAnimation delay={0.6}>
-              <figure className="bg-background-2 dark:bg-background-7 flex size-14 items-center justify-center rounded-full sm:size-[75px]">
-                <div className="dark:bg-background-6 size-10 rounded-full bg-white p-2 sm:size-[60px]">
-                  <Image src={javascript} className="size-full" alt="JavaScript" />
-                </div>
-              </figure>
-            </RevealAnimation>
-            <RevealAnimation delay={0.6}>
-              <figure className="bg-background-2 dark:bg-background-7 flex size-14 items-center justify-center rounded-full sm:size-[75px]">
-                <div className="dark:bg-background-6 size-10 rounded-full bg-white p-2 sm:size-[60px]">
-                  <Image src={google} className="size-full" alt="Google" />
-                </div>
-              </figure>
-            </RevealAnimation>
-            <RevealAnimation delay={0.6}>
-              <figure className="bg-background-2 dark:bg-background-7 flex size-14 items-center justify-center rounded-full sm:size-[75px]">
-                <div className="dark:bg-background-6 size-10 rounded-full bg-white p-2 sm:size-[60px]">
-                  <Image src={jquery} className="size-full" alt="jQuery" />
-                </div>
-              </figure>
-            </RevealAnimation>
-            <RevealAnimation delay={0.7}>
-              <figure className="bg-background-2 dark:bg-background-7 flex size-14 items-center justify-center rounded-full sm:size-[75px]">
-                <div className="dark:bg-background-6 size-10 rounded-full bg-white p-2 sm:size-[60px]">
-                  <Image src={figma} className="size-full" alt="Figma" />
-                </div>
-              </figure>
-            </RevealAnimation>
+          {/* Right floating technologies */}
+          <div className="pointer-events-none absolute inset-y-0 right-0 hidden w-[32%] lg:block">
+            <div className="absolute right-[18%] top-[13%] animate-[float_6s_ease-in-out_infinite]">
+              <Image src={vercel} alt="Vercel" width={66} height={66} />
+            </div>
+
+            <div className="absolute right-[48%] top-[27%] animate-[float_5s_ease-in-out_infinite]">
+              <Image src={nodejs} alt="Node.js" width={68} height={68} />
+            </div>
+
+            <div className="absolute right-[13%] top-[44%] animate-[float_7s_ease-in-out_infinite]">
+              <Image src={javascript} alt="JavaScript" width={65} height={65} />
+            </div>
+
+            <div className="absolute right-[43%] top-[60%] animate-[float_5s_ease-in-out_infinite]">
+              <Image src={google} alt="Google" width={60} height={60} />
+            </div>
+
+            <div className="absolute right-[18%] top-[77%] animate-[float_6s_ease-in-out_infinite]">
+              <Image src={tailwind} alt="Tailwind CSS" width={65} height={65} />
+            </div>
+
+            <div className="absolute right-[65%] top-[84%] animate-[float_5s_ease-in-out_infinite]">
+              <Image src={jquery} alt="jQuery" width={55} height={55} />
+            </div>
+
+            <div className="absolute right-[4%] top-[60%] animate-[float_7s_ease-in-out_infinite]">
+              <Image src={css3} alt="CSS3" width={50} height={50} />
+            </div>
           </div>
+
+          {/* Central content */}
+          <div className="relative z-10 mx-auto flex min-h-[460px] max-w-[520px] flex-col items-center justify-center text-center lg:min-h-[600px]">
+
+            <RevealAnimation delay={0.2}>
+              <span className="mb-6 inline-block text-sm font-semibold uppercase tracking-[0.2em] opacity-60">
+                Technology & Innovation
+              </span>
+            </RevealAnimation>
+
+            <RevealAnimation delay={0.3}>
+              <h2 className="mb-5">
+                Ideas powered by
+                <br />
+                the right technology.
+              </h2>
+            </RevealAnimation>
+
+            <RevealAnimation delay={0.4}>
+              <p className="mb-9 max-w-[430px]">
+                We combine creativity, technology and strategic thinking
+                to build digital experiences that work smarter, perform
+                better and help businesses move forward.
+              </p>
+            </RevealAnimation>
+
+            <RevealAnimation delay={0.5}>
+              <LinkButton
+                href="/contact-us"
+                className="btn btn-secondary btn-md hover:btn-primary inline-block"
+              >
+                Let's Build Together
+              </LinkButton>
+            </RevealAnimation>
+
+          </div>
+
+          {/* Mobile floating technology icons */}
+          <div className="relative z-10 mt-8 flex flex-wrap items-center justify-center gap-7 px-3 lg:hidden">
+            {technologies.map((technology, index) => (
+              <RevealAnimation key={technology.name} delay={0.1 + (index % 5) * 0.08}>
+                <div className="flex size-14 items-center justify-center">
+                  <Image
+                    src={technology.icon}
+                    alt={technology.name}
+                    width={42}
+                    height={42}
+                    className="size-full object-contain"
+                  />
+                </div>
+              </RevealAnimation>
+            ))}
+          </div>
+
         </div>
       </RevealAnimation>
     </section>

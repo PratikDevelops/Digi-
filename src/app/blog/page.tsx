@@ -1,58 +1,47 @@
-import BlogShowcase from '@/components/blog/BlogShowcase';
-import FeaturedBlog from '@/components/blog/FeaturedBlog';
-import CTA from '@/components/shared/cta/CTA';
-import { defaultMetadata } from '@/utils/generateMetaData';
-import { Metadata } from 'next';
+import RevealAnimation from '@/components/animation/RevealAnimation';
+import { blogPosts } from '@/data/blogs/posts';
+import { SITE_URL } from '@/lib/seo';
+import type { Metadata } from 'next';
+import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Insights | SaaS Development, AI & Dashboard Engineering',
-  description: 'Insights on SaaS development, AI integration, and dashboard engineering from the Vergentos team. Practical guidance for founders.',
-  keywords: 'SaaS development insights, AI engineering blog, dashboard design articles',
-  authors: [{ name: 'Vergentos', url: 'https://www.vergentos.com' }],
-  creator: 'Vergentos',
-  publisher: 'Vergentos',
-  robots: 'index, follow',
-  openGraph: {
-    type: 'website',
-    locale: 'en_GB',
-    url: 'https://www.vergentos.com',
-    siteName: 'Vergentos',
-    title: 'Insights | Vergentos',
-    description: 'Practical insights on SaaS development, AI, and dashboard engineering.',
-    images: [
-      {
-        url: 'https://www.vergentos.com/images/og-image.png',
-        width: 1200,
-        height: 630,
-        alt: 'Vergentos Insights',
-      },
-    ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Insights | Vergentos',
-    description: 'SaaS development, AI, and dashboard engineering insights.',
-    images: ['https://www.vergentos.com/images/og-image.png'],
-  },
+  title: 'Editorial Drafts | Digi InFusion',
+  description: 'Unpublished Digi InFusion editorial drafts about websites, applications and search-friendly structure.',
+  alternates: { canonical: `${SITE_URL}/blog` },
+  robots: { index: false, follow: true },
 };
 
-const page = () => {
+export default function BlogDraftsPage() {
   return (
-    <main className="bg-background-3 dark:bg-background-7">
-      <FeaturedBlog />
-      <BlogShowcase />
-      <CTA
-        className="dark:bg-background-5 bg-white"
-        badgeClass="!badge-yellow-v2"
-        badgeText="Start Your Project"
-        ctaHeading="Ready to discuss your technical challenge?"
-        description="Book a free consultation with our  team. No obligation, just expert advice."
-        ctaBtnText="Book a Call"
-        inputType="tel"
-        inputPlaceholder="Enter your phone number"
-      />
+    <main className="bg-background-2">
+      <section className="pt-[150px] pb-16 md:pt-[180px] md:pb-20 lg:pt-[200px] lg:pb-[100px]">
+        <div className="main-container">
+          <div className="mb-12 max-w-[760px]">
+            <span className="badge badge-secondary mb-5">Editorial drafts</span>
+            <h1 className="mb-5 text-heading-2 md:text-heading-1">Articles in preparation</h1>
+            <p className="text-lg text-muted-foreground">
+              These unpublished drafts are for editorial review and are not included in the sitemap or site navigation.
+            </p>
+          </div>
+          <div className="divide-y divide-stroke-1 border-y border-stroke-1">
+            {blogPosts.map((post, index) => (
+              <RevealAnimation key={post.slug} delay={0.1 + index * 0.1}>
+                <article className="py-6 md:py-8">
+                  <span className="mb-3 inline-block text-tagline-2 text-muted-foreground">Draft</span>
+                  <h2 className="mb-3 text-heading-5">
+                    <Link
+                      className="underline decoration-transparent underline-offset-4 transition-colors hover:decoration-current"
+                      href={`/blog/${post.slug}`}>
+                      {post.title}
+                    </Link>
+                  </h2>
+                  <p className="max-w-[720px] text-muted-foreground">{post.description}</p>
+                </article>
+              </RevealAnimation>
+            ))}
+          </div>
+        </div>
+      </section>
     </main>
   );
-};
-
-export default page;
+}

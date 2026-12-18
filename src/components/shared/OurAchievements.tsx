@@ -28,7 +28,7 @@ interface OurAchievementsProps {
 
 const OurAchievements = ({
   achievements,
-  defaultClassName = 'bg-secondary dark:bg-background-6 rounded-[20px] py-6 opacity-0',
+  defaultClassName = 'bg-secondary  rounded-[20px] py-6 opacity-0',
   delay = 0.9,
   instant = true,
   className,
@@ -46,8 +46,8 @@ const OurAchievements = ({
               <div className={`${achievement.bgColor} w-fit rounded-full px-7 py-3.5`}>
                 <achievement.icon />
               </div>
-              <h6 className="flex items-center gap-1 text-white">
-                <div className="font-inherit flex items-center text-white">
+              <h6 className="flex items-center gap-1 text-accent">
+                <div className="font-inherit flex items-center text-accent">
                   <NumberAnimation
                     number={achievement.number}
                     speed={achievement.speed || 2000}

@@ -73,7 +73,7 @@ const AccordionTrigger: React.FC<AccordionTriggerProps> = ({
         return (
           <span
             ref={arrowRef}
-            className={cn('ml-2.5 block sm:ml-auto stroke-secondary dark:stroke-accent', iconClassName)}
+            className={cn('ml-2.5 block sm:ml-auto stroke-secondary ', iconClassName)}
             data-state={isActive ? 'open' : 'closed'}>
             <svg
               data-state={isActive ? 'open' : 'closed'}
@@ -100,8 +100,8 @@ const AccordionTrigger: React.FC<AccordionTriggerProps> = ({
             ref={plusIconRef}
             className={cn('ml-auto block', iconClassName)}
             data-state={isActive ? 'open' : 'closed'}>
-            <span className="bg-secondary dark:bg-accent block h-0.5 w-4"></span>
-            <span className="bg-secondary dark:bg-accent -mt-0.5 block h-0.5 w-4"></span>
+            <span className="bg-secondary  block h-0.5 w-4"></span>
+            <span className="bg-secondary  -mt-0.5 block h-0.5 w-4"></span>
           </span>
         );
 

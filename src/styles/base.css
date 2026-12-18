@@ -8,7 +8,7 @@ Font base styles
   h4,
   h5,
   h6 {
-    @apply font-inter-tight text-secondary dark:text-accent;
+    @apply font-cormorant-garamond text-secondary  
   }
 
   h1 {
@@ -30,7 +30,7 @@ Font base styles
     @apply text-heading-6;
   }
   p {
-    @apply text-tagline-2 sm:text-tagline-1 text-secondary dark:text-accent font-normal;
+    @apply text-tagline-2 sm:text-tagline-1 text-secondary  font-normal;
   }
 }
 
@@ -43,11 +43,11 @@ Solid hex codes - no opacity
 /* Dark mode body text - #9ca3af on black = 4.6:1 contrast */
 
 .text-body-accessible {
-  @apply text-[#6b7280] dark:text-[#9ca3af];
+  @apply text-[#4f625b];
 }
 
 .text-body-muted-accessible {
-  @apply text-[#9ca3af] dark:text-[#6b7280];
+  @apply text-[#eef4f1];
 }
 
 /* For dark backgrounds in light mode (like CTA sections) */

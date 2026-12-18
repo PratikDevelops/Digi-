@@ -6,9 +6,6 @@ import gradient9 from '@public/images/ns-img-501.png';
 import gradient32 from '@public/images/ns-img-520.png';
 import gradient33 from '@public/images/ns-img-521.png';
 import gradient34 from '@public/images/ns-img-522.png';
-import integrationImage2Dark from '@public/images/ns-img-dark-123.png';
-import integrationImage3Dark from '@public/images/ns-img-dark-124.png';
-import integrationImage4Dark from '@public/images/ns-img-dark-125.png';
 import Image from 'next/image';
 import Link from 'next/link';
 import RevealAnimation from '../animation/RevealAnimation';
@@ -19,7 +16,7 @@ import StackCardWrapper from '../ui/stack-card/StackCardWrapper';
 const Integration = () => {
   return (
     <section className="pt-16 pb-16 md:pt-20 md:pb-20 lg:pt-[90px] lg:pb-[90px] xl:pt-[150px] xl:pb-[250px]">
-      <div className="bg-background-2 dark:bg-background-5">
+      <div className="bg-background-2 ">
         <div className="main-container">
           <div className="flex flex-col items-start gap-x-[140px] gap-y-24 lg:flex-row">
             <div className="mx-auto w-full max-w-[520px] text-center lg:sticky lg:top-28 lg:mx-0 lg:max-w-full lg:flex-1 lg:text-left">
@@ -39,7 +36,7 @@ const Integration = () => {
                   <LinkButton
                     href="/process"
                     rel="noopener noreferrer"
-                    className="btn btn-secondary hover:btn-primary dark:btn-transparent btn-md mx-auto w-[85%] md:w-auto">
+                    className="btn btn-secondary hover:btn-primary  btn-md mx-auto w-[85%] md:w-auto">
                     Start Your Journey
                   </LinkButton>
                 </div>
@@ -58,7 +55,7 @@ const Integration = () => {
                     <figure className="pointer-events-none absolute top-[-66%] left-[-52%] z-[-1] w-[600px] rotate-[-41deg] select-none md:top-[-99%] md:left-[-103%] md:w-[900px] xl:w-[1050px]">
                       <Image src={gradient32} alt="gradient-border" className="h-full w-full object-cover" />
                     </figure>
-                    <figure className="dark:bg-background-5 space-y-6 rounded-xl bg-white p-8">
+                    <figure className=" space-y-6 rounded-xl bg-white p-8">
                       <figcaption className="space-y-2">
                         <h3 className="text-heading-5">Strategic Discovery &amp; Planning.</h3>
                         <p className="max-w-[250px]">
@@ -85,7 +82,7 @@ const Integration = () => {
                     <figure className="pointer-events-none absolute top-[-76%] left-[-62%] z-[-1] w-[600px] rotate-[-41deg] select-none md:top-[-111%] md:left-[-103%] md:w-[900px] xl:w-[1050px]">
                       <Image src={gradient33} alt="gradient-border" className="h-full w-full object-cover" />
                     </figure>
-                    <figure className="dark:bg-background-5 space-y-6 rounded-xl bg-white p-8">
+                    <figure className=" space-y-6 rounded-xl bg-white p-8">
                       <figcaption className="space-y-2">
                         <h3 className="text-heading-5">Bespoke UI/UX Design.</h3>
                         <p className="max-w-[250px]">Crafting high-converting, mobile-first interfaces that embody your brand’s authority and deliver seamless user experiences.</p>
@@ -94,12 +91,7 @@ const Integration = () => {
                         <Image
                           src={integrationImage2}
                           alt="case icon"
-                          className="w-full md:max-h-[300px] md:min-h-[300px] dark:hidden"
-                        />
-                        <Image
-                          src={integrationImage2Dark}
-                          alt="case icon"
-                          className="hidden w-full md:max-h-[300px] md:min-h-[300px] dark:block"
+                          className="w-full md:max-h-[300px] md:min-h-[300px] "
                         />
                       </div>
                     </figure>
@@ -115,7 +107,7 @@ const Integration = () => {
                     <figure className="pointer-events-none absolute top-[-75%] left-[-65%] z-[-1] w-[600px] rotate-[-41deg] select-none md:top-[-111%] md:left-[-103%] md:w-[900px] xl:w-[1050px]">
                       <Image src={gradient34} alt="gradient-border" className="h-full w-full object-cover" />
                     </figure>
-                    <figure className="dark:bg-background-5 space-y-6 rounded-xl bg-white p-8">
+                    <figure className=" space-y-6 rounded-xl bg-white p-8">
                       <figcaption className="space-y-2">
                         <h3 className="text-heading-5">Development &amp; AI Integration.</h3>
                         <p className="max-w-[250px]">Engineering robust platforms with custom CMS capabilities and intelligent automation to future-proof your digital infrastructure.</p>
@@ -124,12 +116,7 @@ const Integration = () => {
                         <Image
                           src={integrationImage3}
                           alt="case icon"
-                          className="w-full md:max-h-[300px] md:min-h-[300px] dark:hidden"
-                        />
-                        <Image
-                          src={integrationImage3Dark}
-                          alt="case icon"
-                          className="hidden w-full md:max-h-[300px] md:min-h-[300px] dark:block"
+                          className="w-full md:max-h-[300px] md:min-h-[300px] "
                         />
                       </div>
                     </figure>
@@ -145,7 +132,7 @@ const Integration = () => {
                     <figure className="pointer-events-none absolute top-[-66%] left-[-30%] z-[-1] w-[600px] rotate-[245deg] select-none max-[376px]:left-[-40%] md:top-[-97%] md:left-[-60%] md:w-[900px] lg:left-[-48%] xl:w-[1050px]">
                       <Image src={gradient9} alt="gradient-border" className="h-full w-full object-cover" />
                     </figure>
-                    <figure className="dark:bg-background-5 space-y-6 rounded-xl bg-white p-8">
+                    <figure className=" space-y-6 rounded-xl bg-white p-8">
                       <figcaption className="space-y-2">
                         <h3 className="text-heading-5">Optimisation &amp; Continuous Growth.</h3>
                         <p className="max-w-[250px]">
@@ -157,12 +144,7 @@ const Integration = () => {
                           <Image
                             src={integrationImage4}
                             alt="case icon"
-                            className="w-full rounded-xl md:max-h-[300px] md:min-h-[300px] dark:hidden"
-                          />
-                          <Image
-                            src={integrationImage4Dark}
-                            alt="case icon"
-                            className="hidden w-full rounded-xl md:max-h-[300px] md:min-h-[300px] dark:block"
+                            className="w-full rounded-xl md:max-h-[300px] md:min-h-[300px] "
                           />
                         </Link>
                       </div>

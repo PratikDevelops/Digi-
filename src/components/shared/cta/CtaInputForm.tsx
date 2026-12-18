@@ -4,7 +4,7 @@ import RevealAnimation from '@/components/animation/RevealAnimation';
 import { cn } from '@/utils/cn';
 import { useState } from 'react';
 
-const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mbdlreqa';
+const ENQUIRY_ENDPOINT = '/api/enquiry';
 
 interface CtaInputFormProps {
   btnClass?: string;
@@ -28,13 +28,20 @@ const CtaInputForm = ({
     e.preventDefault();
     setStatus('submitting');
     try {
-      const res = await fetch(FORMSPREE_ENDPOINT, {
+      const res = await fetch(ENQUIRY_ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ [inputType === 'tel' ? 'phone' : 'email']: value }),
+        body: JSON.stringify({
+          name: 'Website CTA enquiry',
+          email: inputType === 'email' ? value : 'cta@digiinfusion.local',
+          phone: inputType === 'tel' ? value : '',
+          description: 'Enquiry submitted from a homepage call-to-action.',
+        }),
       });
       setStatus(res.ok ? 'success' : 'error');
-      if (res.ok) setValue('');
+      if (res.ok) {
+        setValue('');
+      }
     } catch {
       setStatus('error');
     }
@@ -61,7 +68,7 @@ const CtaInputForm = ({
             value={value}
             onChange={e => setValue(e.target.value)}
             className={cn(
-              'placeholder:text-secondary/50 dark:placeholder:text-accent/60 text-secondary dark:text-accent border-secondary/30 dark:border-stroke-7 focus-visible:outline-stroke-7 focus:border-primary-400 dark:focus:border-primary-400 h-12 w-[85%] rounded-full border bg-transparent px-[18px] py-3 font-normal placeholder:font-normal focus:outline-none focus-visible:outline-1 md:w-[430px] lg:w-[340px]',
+              'placeholder:text-muted-foreground text-secondary border-secondary  focus-visible:outline-stroke-7 focus:border-primary-400  h-12 w-[85%] rounded-full border bg-transparent px-[18px] py-3 font-normal placeholder:font-normal focus:outline-none focus-visible:outline-1 md:w-[430px] lg:w-[340px]',
               inputFieldClass,
             )}
             aria-label="cta-input"
@@ -69,13 +76,15 @@ const CtaInputForm = ({
           <button
             type="submit"
             disabled={status === 'submitting'}
-            className={cn('btn btn-md btn-primary hover:btn-secondary dark:hover:btn-accent h-12 w-[85%] md:w-auto disabled:opacity-60 disabled:cursor-not-allowed', btnClass)}
+            className={cn('btn btn-md btn-primary hover:btn-secondary  h-12 w-[85%] md:w-auto disabled:opacity-60 disabled:cursor-not-allowed', btnClass)}
             aria-label="cta-button">
             <span>{status === 'submitting' ? 'Sending…' : ctaBtnText}</span>
           </button>
         </form>
         {status === 'error' && (
-          <p className="text-red-500 text-sm text-center">Something went wrong. Please email hello@vergentos.com</p>
+          <p className="text-red-700 text-sm text-center">
+            Please email <a className="underline" href="mailto:digiinfusion.contact@gmail.com">digiinfusion.contact@gmail.com</a> or use <a className="underline" href="https://wa.me/918928166954">WhatsApp</a>.
+          </p>
         )}
       </div>
     </RevealAnimation>

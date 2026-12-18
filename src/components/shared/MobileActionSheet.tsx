@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { cn } from '@/utils/cn';
@@ -22,7 +22,9 @@ const MobileActionSheet = () => {
   }, []);
 
   useEffect(() => {
-    if (!isMobile) return;
+    if (!isMobile) {
+      return;
+    }
 
     const handleScroll = () => {
       const currentScrollY = window.scrollY;
@@ -45,7 +47,9 @@ const MobileActionSheet = () => {
     setIsVisible(false);
   };
 
-  if (!isMobile) return null;
+  if (!isMobile) {
+    return null;
+  }
 
   return (
     <div
@@ -62,37 +66,31 @@ const MobileActionSheet = () => {
       )}
       
       {/* Action Sheet */}
-      <div className="bg-[#1a1a1c] rounded-t-[20px] shadow-2xl p-6 pb-8">
+      <div className="bg-secondary rounded-t-[20px] shadow-2xl p-6 pb-8">
         {/* Handle bar */}
         <div className="flex justify-center mb-4">
-          <div className="w-10 h-1 bg-white/30 rounded-full" />
+          <div className="w-10 h-1 bg-primary rounded-full" />
         </div>
         
         {/* Title */}
-        <p className="text-center text-white font-medium mb-4">
+        <p className="text-center text-accent font-medium mb-4">
           Ready to discuss your project?
         </p>
         
         {/* Buttons */}
-        <div className="flex gap-3">
+        <div>
           <Link 
-            href="/signup" 
+            href="/contact-us" 
             onClick={handleDismiss}
-            className="btn btn-primary btn-md flex-1 text-center">
-            <span>Start Project</span>
+            className="btn btn-primary btn-md w-full text-center">
+            <span>Start a Project</span>
           </Link>
-          <a 
-            href="tel:+44 (0) [PHONE-TO-CONFIRM]" 
-            onClick={handleDismiss}
-            className="btn btn-secondary btn-md flex-1 text-center">
-            <span>Call Us</span>
-          </a>
         </div>
         
         {/* Dismiss link */}
         <button 
           onClick={handleDismiss}
-          className="w-full text-center text-sm text-white/70 mt-4 py-2">
+          className="w-full text-center text-sm text-primary-50 mt-4 py-2">
           Maybe later
         </button>
       </div>
@@ -101,3 +99,4 @@ const MobileActionSheet = () => {
 };
 
 export default MobileActionSheet;
+

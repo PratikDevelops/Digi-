@@ -1,54 +1,52 @@
 import ContactInfo from '@/components/contact-page/ContactInfo';
-import CTA from '@/components/shared/cta/CTA';
-import { defaultMetadata } from '@/utils/generateMetaData';
+import { JsonLd } from '@/components/json-ld/JsonLd';
+import { SITE_URL } from '@/lib/seo';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Contact Vergentos | Hire a SaaS Development Agency',
-  description: 'Talk to Vergentos about your SaaS project. Bespoke SaaS development, AI integration, and dashboard engineering for ambitious teams.',
-  keywords: 'hire SaaS development agency, find a SaaS developer, hire SaaS engineers, SaaS development quote',
-  authors: [{ name: 'Vergentos', url: 'https://www.vergentos.com' }],
-  creator: 'Vergentos',
-  publisher: 'Vergentos',
+  title: 'Contact Digi InFusion | Digital Agency in Mumbai',
+  description: 'Contact Digi InFusion in Mumbai about website development, applications, design, marketing, video and business automation.',
+  keywords: 'contact digital agency Mumbai, website project enquiry, application development enquiry',
+  alternates: { canonical: `${SITE_URL}/contact-us` },
+  authors: [{ name: 'Digi InFusion', url: 'https://www.digiinfusion.com/' }],
+  creator: 'Digi InFusion',
+  publisher: 'Digi InFusion',
   robots: 'index, follow',
   openGraph: {
     type: 'website',
-    locale: 'en_GB',
-    url: 'https://www.vergentos.com',
-    siteName: 'Vergentos',
-    title: 'Contact Vergentos | Hire a SaaS Development Agency',
-    description: 'Talk to a senior SaaS engineering team about your bespoke platform, AI tool, or dashboard.',
+    locale: 'en_IN',
+    url: 'https://www.digiinfusion.com/contact-us',
+    siteName: 'Digi InFusion',
+    title: 'Contact Digi InFusion',
+    description: 'Contact Digi InFusion in Mumbai.',
     images: [
       {
-        url: 'https://www.vergentos.com/images/og-image.png',
+        url: 'https://www.digiinfusion.com/images/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Contact Vergentos',
+        alt: 'Contact Digi InFusion',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Contact Vergentos | Hire a SaaS Development Agency',
-    description: 'Hire a SaaS development agency for your project.',
-    images: ['https://www.vergentos.com/images/og-image.png'],
+    title: 'Contact Digi InFusion',
+    description: 'Contact Digi InFusion in Mumbai.',
+    images: ['https://www.digiinfusion.com/images/og-image.png'],
   },
 };
 
-const ContactUs = () => {
+const ContactUs = async ({ searchParams }: { searchParams: Promise<{ service?: string }> }) => {
+  const params = await searchParams;
   return (
-    <main className="bg-background-3 dark:bg-background-7">
-      <ContactInfo />
-      <CTA
-        className="dark:bg-background-5 bg-white"
-        badgeClass="badge-yellow-v2"
-        badgeText="Prefer a Call?"
-        ctaBtnText="Request Callback"
-        ctaHeading="We'll call you back"
-        description="Leave your number and we'll get back to you within 2 hours during business hours."
-        inputType="tel"
-        inputPlaceholder="Enter your phone number"
+    <main className="bg-background-3 ">
+      <JsonLd
+        breadcrumbs={[
+          { position: 1, name: 'Home', item: `${SITE_URL}/` },
+          { position: 2, name: 'Contact', item: `${SITE_URL}/contact-us` },
+        ]}
       />
+      <ContactInfo initialService={params.service} />
     </main>
   );
 };

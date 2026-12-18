@@ -1,42 +1,56 @@
 /* =========================
-All the varaiables are added here
+Design tokens — single source of truth
 =========================== */
+/* Primary brand colors (from logo palette) */
+:root {
+  --color-ink: #183b32;
+  --color-ember: #e66b45;
+  --color-paper: #fffefa;
+}
+
 @theme {
   /* =============== FONTS =============== */
-  --font-inter-tight: 'Inter Tight', sans-serif;
+  --font-inter-tight: 'Manrope', sans-serif;
+  --font-cormorant-garamond: 'Cormorant Garamond', serif;
+  --font-manrope: 'Manrope', sans-serif;
   /* =============== COLORS =============== */
-  /* Brand Accents - Vergentos Blue */
-  --color-primary-50: #e8f7fe;
-  --color-primary-100: #d1effd;
-  --color-primary-200: #a3dffb;
-  --color-primary-300: #75cff9;
-  --color-primary-400: #47bff7;
-  --color-primary-500: #27affb; /* Key Branding & Buttons */
-  --color-primary-600: #0899e5;
-  --color-primary-700: #0677b3;
-  --color-primary-800: #045581;
+  /* Brand accents */
+  --color-primary-50: #eef4f1;
+  --color-primary: #183b32;
+  --color-primary-100: #dce8e3;
+  --color-primary-200: #b9d1c7;
+  --color-primary-300: #96baab;
+  --color-primary-400: #5f806f;
+  --color-primary-500: #183b32;
+  --color-primary-600: #183b32;
+  --color-primary-700: #122e27;
+  --color-primary-800: #0d211c;
 
   /* Secondary & Typography */
-  --color-secondary: #1a1a1c;
-  --color-accent: #fcfcfc; /* Pure White for Headings */
-  --color-split-text: #1a1a1c;
+  --color-secondary: #183b32;
+  --color-accent: #fffefa;
+  --color-split-text: #183b32;
+  --color-foreground: #183b32;
+  --color-muted-foreground: #4f625b;
+  --color-ember-text: #a43d20;
+  --color-ring: #e66b45;
 
   /* Background Layers - Optimized for Dark Mode UX */
-  --color-background-1: #fcfcfd;
-  --color-background-2: #f9fafb;
-  --color-background-3: #f4f5f8;
-  --color-background-4: #f0f2f6;
-  --color-background-5: #000000; /* Bento/Card Backgrounds - Pure Black */
-  --color-background-6: #0a0a0a;
-  --color-background-7: #222222; /* Section Backgrounds - Dark Grey */
-  --color-background-8: #000000; /* Main Hero & Page Background - Pure Black */
-  --color-background-9: #1a1a1a;
-  --color-background-10: #ebebeb;
-  --color-background-11: #b5b5b9; /* Soft Grey for Body/Sub-text */
-  --color-background-12: #eaeceb;
+  --color-background-1: #fffefa;
+  --color-background-2: #fffefa;
+  --color-background-3: #f4f2ec;
+  --color-background-4: #eeece5;
+  --color-background-5: #183b32;
+  --color-background-6: #183b32;
+  --color-background-7: #f4f2ec;
+  --color-background-8: #183b32;
+  --color-background-9: #183b32;
+  --color-background-10: #eeece5;
+  --color-background-11: #6b756f;
+  --color-background-12: #e6e3da;
 
   /* Borders & Dividers */
-  --color-stroke-1: #dfe4eb;
+  --color-stroke-1: #dedfd8;
   --color-stroke-2: #e3e7ed;
   --color-stroke-3: #d7dde5;
   --color-stroke-4: #eceff4;
@@ -51,12 +65,12 @@ All the varaiables are added here
   --color-ns-green: #c6f56f;
   --color-ns-magenta: #E879F9; /* Accent Marker - AA Accessible */ /* AI/Automation Marker */
   --color-ns-red: #ffb9a2;
-  --color-ns-cyan: #27affb; /* Web Development Marker - Vergentos Blue */
+  --color-ns-cyan: #183b32;
   --color-ns-green-light: #e8fbc6;
   --color-ns-cyan-light: #d1effd;
   --color-ns-yellow-light: #d0fcff;
 
-  --color-gradient-1: linear-gradient(135deg, #27affb 0%, #ffc2ad 100%);
+  --color-gradient-1: linear-gradient(135deg, #183b32 0%, #e66b45 100%);
   --color-gradient-2: linear-gradient(135deg, #f9eb57 0%, #f99988 100%);
   --color-gradient-3: linear-gradient(135deg, #27affb 0%, #f9eb57 100%);
   --color-gradient-4: linear-gradient(135deg, #27affb 0%, #23eed6 100%);
@@ -67,7 +81,7 @@ All the varaiables are added here
   --color-gradient-9: linear-gradient(156deg, #dfb0ff 32.92%, #fdbedc 91%);
   --color-gradient-10: linear-gradient(135deg, #27affb 0%, #c6f56f 100%);
   --color-gradient-11: linear-gradient(179deg, rgba(255, 255, 255, 0) 0.68%, #fff 79.47%);
-  --color-gradient-12: radial-gradient(73.01% 80.77% at 19.23% 47.79%, #27affb 0%, rgba(39, 175, 251, 0) 100%);
+  --color-gradient-12: radial-gradient(73.01% 80.77% at 19.23% 47.79%, #e66b45 0%, rgba(230, 107, 69, 0) 100%);
 
   /* =============== TYPOGRAPHY =============== */
   --text-heading-1: 4.25rem;
@@ -117,6 +131,3 @@ All the varaiables are added here
   --stack-cards-gap: 2rem;
 }
 
-.dark {
-  --color-split-text: #fcfcfc;
-}

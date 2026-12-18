@@ -5,7 +5,7 @@ const AboutIcon = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 20 20"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent size-5', className)}>
+    className={cn('stroke-secondary  size-5', className)}>
     <path
       d="M10.0003 18.3334C14.6027 18.3334 18.3337 14.6024 18.3337 10C18.3337 5.39765 14.6027 1.66669 10.0003 1.66669C5.39795 1.66669 1.66699 5.39765 1.66699 10C1.66699 14.6024 5.39795 18.3334 10.0003 18.3334Z"
       strokeLinecap="round"
@@ -20,7 +20,7 @@ const ServiceIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 20 20"
-    className={cn('stroke-secondary dark:stroke-accent size-5', className)}
+    className={cn('stroke-secondary  size-5', className)}
     fill="none">
     <path
       d="M10 13.75C12.0711 13.75 13.75 12.0711 13.75 10C13.75 7.92893 12.0711 6.25 10 6.25C7.92893 6.25 6.25 7.92893 6.25 10C6.25 12.0711 7.92893 13.75 10 13.75Z"
@@ -29,7 +29,7 @@ const ServiceIcon = ({ className }: { className?: string }) => (
     />
     <path
       d="M9.59975 3.4495L8.12557 2.34419C8.04647 2.28469 7.95437 2.24484 7.85685 2.22792C7.75933 2.211 7.65918 2.2175 7.56467 2.24688C7.1081 2.38985 6.66515 2.57312 6.24103 2.79452C6.15323 2.84057 6.07765 2.90685 6.02051 2.98787C5.96338 3.06889 5.92633 3.16233 5.91242 3.26049L5.65182 5.08478C5.55248 5.17284 5.45523 5.26442 5.36007 5.35953C5.26493 5.45467 5.17332 5.55195 5.08525 5.65136L5.08521 5.65139L3.26124 5.91223C3.16324 5.92608 3.06993 5.96303 2.98901 6.02002C2.90809 6.07702 2.84187 6.15242 2.79581 6.24003C2.57407 6.66397 2.39044 7.10678 2.2471 7.56323C2.21759 7.65787 2.211 7.75818 2.22789 7.85587C2.24478 7.95356 2.28466 8.04584 2.34423 8.12508L3.44993 9.59932C3.44195 9.73182 3.43794 9.86535 3.4379 9.9999C3.4379 10.1344 3.44191 10.268 3.44993 10.4006L3.44993 10.4006L2.34462 11.8748C2.28512 11.9539 2.24527 12.046 2.22835 12.1435C2.21143 12.241 2.21793 12.3412 2.2473 12.4357C2.39028 12.8923 2.57355 13.3352 2.79495 13.7593C2.841 13.8471 2.90727 13.9227 2.98829 13.9799C3.06931 14.037 3.16276 14.074 3.26092 14.088L5.08521 14.3486C5.17326 14.4479 5.26484 14.5451 5.35996 14.6403C5.45509 14.7354 5.55237 14.827 5.65179 14.9151L5.65182 14.9152L5.91265 16.7391C5.92651 16.8371 5.96345 16.9304 6.02045 17.0114C6.07744 17.0923 6.15285 17.1585 6.24046 17.2046C6.66439 17.4263 7.1072 17.6099 7.56365 17.7533C7.6583 17.7828 7.7586 17.7894 7.8563 17.7725C7.95399 17.7556 8.04626 17.7157 8.1255 17.6561L9.59974 16.5504C9.73225 16.5584 9.86577 16.5624 10.0003 16.5625C10.1349 16.5625 10.2684 16.5585 10.401 16.5504L10.4011 16.5504L11.8752 17.6558C11.9543 17.7153 12.0464 17.7551 12.144 17.772C12.2415 17.7889 12.3416 17.7824 12.4361 17.7531C12.8927 17.6101 13.3357 17.4268 13.7598 17.2054C13.8476 17.1594 13.9232 17.0931 13.9803 17.0121C14.0374 16.9311 14.0745 16.8376 14.0884 16.7395L14.349 14.9152C14.4483 14.8271 14.5456 14.7355 14.6407 14.6404C14.7359 14.5453 14.8275 14.448 14.9156 14.3486L14.9156 14.3486L16.7396 14.0877C16.8376 14.0739 16.9309 14.0369 17.0118 13.9799C17.0927 13.9229 17.1589 13.8475 17.205 13.7599C17.4267 13.336 17.6104 12.8932 17.7537 12.4367C17.7832 12.3421 17.7898 12.2418 17.7729 12.1441C17.756 12.0464 17.7161 11.9541 17.6566 11.8749L16.5509 10.4006C16.5589 10.2681 16.5629 10.1346 16.5629 10.0001C16.5629 9.86551 16.5589 9.73195 16.5509 9.59937L16.5509 9.59932L17.6562 8.12514C17.7157 8.04605 17.7555 7.95394 17.7725 7.85642C17.7894 7.7589 17.7829 7.65876 17.7535 7.56424C17.6105 7.10767 17.4273 6.66472 17.2059 6.2406C17.1598 6.15281 17.0935 6.07722 17.0125 6.02008C16.9315 5.96295 16.838 5.9259 16.7399 5.91199L14.9156 5.65139C14.8275 5.55206 14.736 5.45481 14.6408 5.35964C14.5457 5.2645 14.4484 5.1729 14.349 5.08482L14.349 5.08478L14.0881 3.26082C14.0743 3.16281 14.0373 3.06951 13.9804 2.98858C13.9234 2.90766 13.848 2.84144 13.7603 2.79539C13.3364 2.57364 12.8936 2.39002 12.4371 2.24668C12.3425 2.21716 12.2422 2.21057 12.1445 2.22746C12.0468 2.24435 11.9545 2.28423 11.8753 2.34381L10.4011 3.4495C10.2685 3.44152 10.135 3.43751 10.0005 3.43747C9.86593 3.43747 9.73237 3.44148 9.5998 3.4495L9.59975 3.4495Z"
-      className="stroke-secondary dark:stroke-accent {=$class}"
+      className="stroke-secondary  {=$class}"
       strokeLinecap="round"
       strokeLinejoin="round"
     />
@@ -41,7 +41,7 @@ const TeamIcon = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 20 20"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent', className)}>
+    className={cn('stroke-secondary ', className)}>
     <path
       d="M19.167 17.5V15.8333C19.1664 15.0948 18.9206 14.3773 18.4681 13.7936C18.0156 13.2099 17.3821 12.793 16.667 12.6083"
       strokeLinecap="round"
@@ -68,7 +68,7 @@ const TeamIcon = ({ className }: { className?: string }) => (
 const CareerIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className={cn('stroke-secondary dark:stroke-accent h-[15px] w-4', className)}
+    className={cn('stroke-secondary  h-[15px] w-4', className)}
     viewBox="0 0 16 15"
     fill="none">
     <path
@@ -95,7 +95,7 @@ const CareerIconV2 = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 20 20"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent size-5', className)}>
+    className={cn('stroke-secondary  size-5', className)}>
     <g clipPath="url(#clip0_3582_21197)">
       <path
         d="M19.167 17.5001V15.8334C19.1664 15.0948 18.9206 14.3774 18.4681 13.7937C18.0156 13.2099 17.3821 12.793 16.667 12.6084"
@@ -129,7 +129,7 @@ const CareerIconV2 = ({ className }: { className?: string }) => (
 const ManifestoIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className={cn('stroke-secondary dark:stroke-accent size-4', className)}
+    className={cn('stroke-secondary  size-4', className)}
     viewBox="0 0 16 16"
     fill="none">
     <path d="M7.375 10.5H4.875V8L12.375 0.5L14.875 3L7.375 10.5Z" strokeLinecap="round" strokeLinejoin="round" />
@@ -145,7 +145,7 @@ const ManifestoIcon = ({ className }: { className?: string }) => (
 const WhyChooseUsIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className={cn('stroke-secondary dark:stroke-accent size-[18px]', className)}
+    className={cn('stroke-secondary  size-[18px]', className)}
     viewBox="0 0 18 18"
     fill="none">
     <path
@@ -155,7 +155,7 @@ const WhyChooseUsIcon = ({ className }: { className?: string }) => (
     />
     <path
       d="M8.625 13.625C9.14277 13.625 9.5625 13.2053 9.5625 12.6875C9.5625 12.1697 9.14277 11.75 8.625 11.75C8.10723 11.75 7.6875 12.1697 7.6875 12.6875C7.6875 13.2053 8.10723 13.625 8.625 13.625Z"
-      className="fill-secondary dark:fill-accent"
+      className="fill-secondary "
     />
     <path
       d="M8.625 9.87537V9.25037C9.05765 9.25037 9.48058 9.12207 9.84031 8.88171C10.2 8.64134 10.4804 8.2997 10.646 7.89999C10.8116 7.50027 10.8549 7.06044 10.7705 6.63611C10.6861 6.21177 10.4777 5.822 10.1718 5.51607C9.86587 5.21014 9.47609 5.0018 9.05176 4.9174C8.62743 4.83299 8.18759 4.87631 7.78788 5.04188C7.38817 5.20745 7.04653 5.48782 6.80616 5.84756C6.5658 6.20729 6.4375 6.63022 6.4375 7.06287"
@@ -168,7 +168,7 @@ const WhyChooseUsIcon = ({ className }: { className?: string }) => (
 const CustomersIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className={cn('stroke-secondary dark:stroke-accent h-[17px] w-[14px] shrink-0', className)}
+    className={cn('stroke-secondary  h-[17px] w-[14px] shrink-0', className)}
     viewBox="0 0 14 17"
     fill="none">
     <path
@@ -189,7 +189,7 @@ const UseCaseIcon = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 14 18"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent h-[18px] w-[14px]', className)}>
+    className={cn('stroke-secondary  h-[18px] w-[14px]', className)}>
     <path d="M3.625 16.7501H9.875" strokeLinecap="round" strokeLinejoin="round" />
     <path d="M6.75 14.2501V9.87506" strokeLinecap="round" strokeLinejoin="round" />
     <path d="M4.25 7.37506L6.75 9.87506L9.25 7.37506" strokeLinecap="round" strokeLinejoin="round" />
@@ -204,7 +204,7 @@ const UseCaseIcon = ({ className }: { className?: string }) => (
 const CaseStudyICon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className={cn('stroke-secondary dark:stroke-accent size-4', className)}
+    className={cn('stroke-secondary  size-4', className)}
     viewBox="0 0 16 16"
     fill="none">
     <path
@@ -219,7 +219,7 @@ const CaseStudyICon = ({ className }: { className?: string }) => (
 const FeatureIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className={cn('stroke-secondary dark:stroke-accent size-4', className)}
+    className={cn('stroke-secondary  size-4', className)}
     viewBox="0 0 20 20"
     fill="none">
     <path
@@ -234,21 +234,21 @@ const TestimonialIcon = ({ className }: { className?: string }) => (
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 15" fill="none" className={cn('h-[15px] w-4', className)}>
     <path
       d="M4.04304 11.8966L1.52717 14.0115C1.43607 14.0881 1.32499 14.1371 1.207 14.1527C1.08901 14.1683 0.969011 14.1499 0.861119 14.0997C0.753228 14.0494 0.661928 13.9694 0.597956 13.869C0.533984 13.7687 0.5 13.6521 0.5 13.5331V1.125C0.5 0.95924 0.565848 0.800269 0.683058 0.683058C0.800269 0.565848 0.95924 0.5 1.125 0.5H14.875C15.0408 0.5 15.1997 0.565848 15.3169 0.683058C15.4342 0.800269 15.5 0.95924 15.5 1.125V11.125C15.5 11.2908 15.4342 11.4497 15.3169 11.5669C15.1997 11.6842 15.0408 11.75 14.875 11.75H4.44522C4.29808 11.75 4.15567 11.8019 4.04304 11.8966Z"
-      className="stroke-secondary dark:stroke-accent"
+      className="stroke-secondary "
       strokeLinecap="round"
       strokeLinejoin="round"
     />
     <path
       d="M8 7.06244C8.51777 7.06244 8.9375 6.64271 8.9375 6.12494C8.9375 5.60717 8.51777 5.18744 8 5.18744C7.48223 5.18744 7.0625 5.60717 7.0625 6.12494C7.0625 6.64271 7.48223 7.06244 8 7.06244Z"
-      className="fill-secondary dark:fill-accent"
+      className="fill-secondary "
     />
     <path
       d="M4.25 7.06244C4.76777 7.06244 5.1875 6.64271 5.1875 6.12494C5.1875 5.60717 4.76777 5.18744 4.25 5.18744C3.73223 5.18744 3.3125 5.60717 3.3125 6.12494C3.3125 6.64271 3.73223 7.06244 4.25 7.06244Z"
-      className="fill-secondary dark:fill-accent"
+      className="fill-secondary "
     />
     <path
       d="M11.75 7.06244C12.2678 7.06244 12.6875 6.64271 12.6875 6.12494C12.6875 5.60717 12.2678 5.18744 11.75 5.18744C11.2322 5.18744 10.8125 5.60717 10.8125 6.12494C10.8125 6.64271 11.2322 7.06244 11.75 7.06244Z"
-      className="fill-secondary dark:fill-accent"
+      className="fill-secondary "
     />
   </svg>
 );
@@ -256,7 +256,7 @@ const TestimonialIcon = ({ className }: { className?: string }) => (
 const IntegrationIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className={cn('stroke-secondary dark:stroke-accent size-4', className)}
+    className={cn('stroke-secondary  size-4', className)}
     viewBox="0 0 20 20"
     fill="none">
     <path
@@ -276,7 +276,7 @@ const IntegrationIconV2 = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 15 15"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent size-[15px]', className)}>
+    className={cn('stroke-secondary  size-[15px]', className)}>
     <path
       d="M2.6875 14.25C3.89562 14.25 4.875 13.2706 4.875 12.0625C4.875 10.8544 3.89562 9.875 2.6875 9.875C1.47938 9.875 0.5 10.8544 0.5 12.0625C0.5 13.2706 1.47938 14.25 2.6875 14.25Z"
       strokeLinecap="round"
@@ -303,7 +303,7 @@ const IntegrationIconV2 = ({ className }: { className?: string }) => (
 const ProcessICon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className={cn('stroke-secondary dark:stroke-accent size-4', className)}
+    className={cn('stroke-secondary  size-4', className)}
     viewBox="0 0 20 20"
     fill="none">
     <path
@@ -318,7 +318,7 @@ const PressIcon = ({ className }: { className?: string }) => (
   <svg
     aria-hidden="true"
     xmlns="http://www.w3.org/2000/svg"
-    className={cn('stroke-secondary dark:stroke-accent size-4', className)}
+    className={cn('stroke-secondary  size-4', className)}
     viewBox="0 0 20 20"
     fill="none">
     <path
@@ -332,7 +332,7 @@ const PressIcon = ({ className }: { className?: string }) => (
 const AnalyticsIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className={cn('stroke-secondary dark:stroke-accent size-4', className)}
+    className={cn('stroke-secondary  size-4', className)}
     viewBox="0 0 20 20"
     fill="none">
     <path d="M5 16.6667V11.6667" strokeLinecap="round" strokeLinejoin="round" />
@@ -346,7 +346,7 @@ const AnalyticsIconV2 = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 20 20"
     fill="none"
-    className={cn('size-5, stroke-secondary dark:stroke-accent', className)}>
+    className={cn('size-5, stroke-secondary ', className)}>
     <path d="M5 16.6665V11.6665" strokeLinecap="round" strokeLinejoin="round" />
     <path d="M15 16.6668V8.3335" strokeLinecap="round" strokeLinejoin="round" />
     <path d="M10 16.6668V3.3335" strokeLinecap="round" strokeLinejoin="round" />
@@ -356,7 +356,7 @@ const AnalyticsIconV2 = ({ className }: { className?: string }) => (
 const SecurityIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className={cn('stroke-secondary dark:stroke-accent h-4 w-[15px]', className)}
+    className={cn('stroke-secondary  h-4 w-[15px]', className)}
     viewBox="0 0 15 16"
     fill="none">
     <path
@@ -371,7 +371,7 @@ const SecurityIcon = ({ className }: { className?: string }) => (
 const WhitePaperIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className={cn('stroke-secondary dark:stroke-accent h-[17px] w-[14px]', className)}
+    className={cn('stroke-secondary  h-[17px] w-[14px]', className)}
     viewBox="0 0 14 17"
     fill="none">
     <path d="M4.25 10.5H9.25" strokeLinecap="round" strokeLinejoin="round" />
@@ -393,7 +393,7 @@ const WhitePaperIconV2 = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 20 20"
     fill="none"
-    className={cn('stroke-secondary size-5 dark:stroke-white', className)}>
+    className={cn('stroke-secondary size-5 ', className)}>
     <path
       d="M18.3333 2.5H13.3333C12.4493 2.5 11.6014 2.85119 10.9763 3.47631C10.3512 4.10143 10 4.94928 10 5.83333V17.5C10 16.837 10.2634 16.2011 10.7322 15.7322C11.2011 15.2634 11.837 15 12.5 15H18.3333V2.5Z"
       strokeLinecap="round"
@@ -410,7 +410,7 @@ const WhitePaperIconV2 = ({ className }: { className?: string }) => (
 const BrandKitIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className={cn('stroke-secondary dark:stroke-accent size-4', className)}
+    className={cn('stroke-secondary  size-4', className)}
     viewBox="0 0 16 16"
     fill="none">
     <path
@@ -430,7 +430,7 @@ const BrandKitIcon = ({ className }: { className?: string }) => (
     />
     <path
       d="M3.30371 13.2137C3.82148 13.2137 4.24121 12.794 4.24121 12.2762C4.24121 11.7585 3.82148 11.3387 3.30371 11.3387C2.78594 11.3387 2.36621 11.7585 2.36621 12.2762C2.36621 12.794 2.78594 13.2137 3.30371 13.2137Z"
-      className="fill-secondary dark:fill-accent"
+      className="fill-secondary "
     />
   </svg>
 );
@@ -440,7 +440,7 @@ const DownloadIcon = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 20 20"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent size-5', className)}>
+    className={cn('stroke-secondary  size-5', className)}>
     <path
       d="M17.5 12.5V15.8333C17.5 16.2754 17.3244 16.6993 17.0118 17.0118C16.6993 17.3244 16.2754 17.5 15.8333 17.5H4.16667C3.72464 17.5 3.30072 17.3244 2.98816 17.0118C2.67559 16.6993 2.5 16.2754 2.5 15.8333V12.5"
       strokeLinecap="round"
@@ -454,7 +454,7 @@ const DownloadIcon = ({ className }: { className?: string }) => (
 const BlogIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className={cn('stroke-secondary dark:stroke-accent size-4', className)}
+    className={cn('stroke-secondary  size-4', className)}
     viewBox="0 0 16 16"
     fill="none">
     <path
@@ -469,7 +469,7 @@ const BlogIcon = ({ className }: { className?: string }) => (
 const TutorialIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className={cn('stroke-secondary dark:stroke-accent h-[18px] w-[14px]', className)}
+    className={cn('stroke-secondary  h-[18px] w-[14px]', className)}
     viewBox="0 0 14 18"
     fill="none">
     <path d="M3.625 16.7501H9.875" strokeLinecap="round" strokeLinejoin="round" />
@@ -489,7 +489,7 @@ const TutorialIcon = ({ className }: { className?: string }) => (
 const FaqIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className={cn('stroke-secondary dark:stroke-accent size-[18px]', className)}
+    className={cn('stroke-secondary  size-[18px]', className)}
     viewBox="0 0 18 18"
     fill="none">
     <path
@@ -511,7 +511,7 @@ const GlossaryIcon = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 14 16"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent size-[14px] h-[16px]', className)}>
+    className={cn('stroke-secondary  size-[14px] h-[16px]', className)}>
     <path
       d="M0.5 14.875C0.5 14.3777 0.697544 13.9008 1.04917 13.5492C1.40081 13.1975 1.87772 13 2.375 13H13V0.5H2.375C1.87772 0.5 1.40081 0.697544 1.04917 1.04917C0.697544 1.40081 0.5 1.87772 0.5 2.375V14.875Z"
       strokeLinecap="round"
@@ -525,7 +525,7 @@ const ContactIcon = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 20 20"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent size-5', className)}>
+    className={cn('stroke-secondary  size-5', className)}>
     <g clipPath="url(#clip0_4483_34377)">
       <path
         d="M12.5415 4.16665C13.3555 4.32545 14.1035 4.72353 14.6899 5.30993C15.2763 5.89632 15.6744 6.64437 15.8332 7.45831M12.5415 0.833313C14.2326 1.02118 15.8095 1.77846 17.0134 2.98082C18.2173 4.18318 18.9765 5.75915 19.1665 7.44998M18.3332 14.1V16.6C18.3341 16.8321 18.2866 17.0618 18.1936 17.2744C18.1006 17.4871 17.9643 17.678 17.7933 17.8349C17.6222 17.9918 17.4203 18.1112 17.2005 18.1856C16.9806 18.2599 16.7477 18.2875 16.5165 18.2666C13.9522 17.988 11.489 17.1118 9.32486 15.7083C7.31139 14.4289 5.60431 12.7218 4.32486 10.7083C2.91651 8.53432 2.04007 6.05914 1.76653 3.48331C1.7457 3.25287 1.77309 3.02061 1.84695 2.80133C1.9208 2.58205 2.03951 2.38055 2.1955 2.20966C2.3515 2.03877 2.54137 1.90224 2.75302 1.80875C2.96468 1.71526 3.19348 1.66686 3.42486 1.66665H5.92486C6.32929 1.66267 6.72136 1.80588 7.028 2.06959C7.33464 2.3333 7.53493 2.69952 7.59153 3.09998C7.69705 3.90003 7.89274 4.68559 8.17486 5.44165C8.28698 5.73992 8.31125 6.06408 8.24479 6.37571C8.17832 6.68735 8.02392 6.97341 7.79986 7.19998L6.74153 8.25831C7.92783 10.3446 9.65524 12.072 11.7415 13.2583L12.7999 12.2C13.0264 11.9759 13.3125 11.8215 13.6241 11.7551C13.9358 11.6886 14.2599 11.7129 14.5582 11.825C15.3143 12.1071 16.0998 12.3028 16.8999 12.4083C17.3047 12.4654 17.6744 12.6693 17.9386 12.9812C18.2029 13.2931 18.3433 13.6913 18.3332 14.1Z"
@@ -545,7 +545,7 @@ const SupportIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 17 18"
-    className={cn('stroke-secondary dark:stroke-accent size-[17px] h-[18px]', className)}
+    className={cn('stroke-secondary  size-[17px] h-[18px]', className)}
     fill="none">
     <path
       d="M15.6137 8H13.1137C12.7822 8 12.4643 8.1317 12.2299 8.36612C11.9954 8.60054 11.8637 8.91848 11.8637 9.25V12.375C11.8637 12.7065 11.9954 13.0245 12.2299 13.2589C12.4643 13.4933 12.7822 13.625 13.1137 13.625H14.3637C14.6953 13.625 15.0132 13.4933 15.2476 13.2589C15.482 13.0245 15.6137 12.7065 15.6137 12.375V8ZM15.6137 8C15.6137 7.01031 15.4179 6.03039 15.0374 5.11675C14.6569 4.20311 14.0994 3.3738 13.3969 2.67664C12.6944 1.97947 11.8609 1.42823 10.9444 1.0547C10.0279 0.68116 9.04654 0.492712 8.05687 0.500216C7.0672 0.492712 6.08583 0.68116 5.16932 1.0547C4.25282 1.42823 3.41931 1.97947 2.71684 2.67664C2.01437 3.3738 1.45683 4.20311 1.07636 5.11675C0.695883 6.03039 0.5 7.01031 0.5 8V12.375C0.5 12.7065 0.631696 13.0245 0.866116 13.2589C1.10054 13.4933 1.41848 13.625 1.75 13.625H3C3.33152 13.625 3.64946 13.4933 3.88388 13.2589C4.1183 13.0245 4.25 12.7065 4.25 12.375V9.25C4.25 8.91848 4.1183 8.60054 3.88388 8.36612C3.64946 8.1317 3.33152 8 3 8H0.5"
@@ -565,7 +565,7 @@ const SupportIconV2 = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 16 16"
     fill="none"
-    className={cn('size-4, stroke-secondary dark:stroke-accent', className)}>
+    className={cn('size-4, stroke-secondary ', className)}>
     <path
       d="M1.54912 11.8217C0.617298 10.2509 0.290965 8.3939 0.631402 6.59948C0.971839 4.80507 1.95563 3.19666 3.39803 2.07627C4.84044 0.955873 6.64224 0.400575 8.46509 0.514644C10.2879 0.628714 12.0065 1.4043 13.2979 2.69577C14.5894 3.98725 15.365 5.70576 15.4791 7.52861C15.5932 9.35147 15.0379 11.1533 13.9175 12.5957C12.7971 14.0381 11.1887 15.0219 9.39429 15.3623C7.59988 15.7028 5.74291 15.3765 4.17207 14.4446L4.17209 14.4446L1.58173 15.1847C1.47456 15.2153 1.36115 15.2167 1.25325 15.1887C1.14536 15.1608 1.0469 15.1045 0.968086 15.0257C0.889272 14.9468 0.832968 14.8484 0.80501 14.7405C0.777051 14.6326 0.778456 14.5192 0.809077 14.412L1.54918 11.8216L1.54912 11.8217Z"
       strokeLinecap="round"
@@ -591,7 +591,7 @@ const LoginIcon = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 17 17"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent size-[17px]', className)}>
+    className={cn('stroke-secondary  size-[17px]', className)}>
     <path
       d="M5.27861 8.21139C4.79681 7.00965 4.74472 5.67841 5.13115 4.44269C5.51757 3.20698 6.3188 2.14259 7.39941 1.42943C8.48002 0.716267 9.77372 0.398085 11.0618 0.528665C12.35 0.659244 13.5535 1.23057 14.469 2.14608C15.3845 3.06159 15.9558 4.26513 16.0864 5.55325C16.217 6.84137 15.8988 8.13508 15.1856 9.21568C14.4725 10.2963 13.4081 11.0975 12.1724 11.4839C10.9367 11.8704 9.60542 11.8183 8.40368 11.3365L8.40373 11.3364L7.375 12.3651H5.5V14.2401H3.625V16.1151H0.5V12.9901L5.27875 8.21133L5.27861 8.21139Z"
       strokeLinecap="round"
@@ -605,7 +605,7 @@ const LoginIcon = ({ className }: { className?: string }) => (
     />
     <path
       d="M12.0625 5.49005C12.5803 5.49005 13 5.07032 13 4.55255C13 4.03478 12.5803 3.61505 12.0625 3.61505C11.5447 3.61505 11.125 4.03478 11.125 4.55255C11.125 5.07032 11.5447 5.49005 12.0625 5.49005Z"
-      className="fill-secondary dark:fill-accent"
+      className="fill-secondary "
     />
   </svg>
 );
@@ -613,7 +613,7 @@ const LoginIcon = ({ className }: { className?: string }) => (
 const SignUpIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className={cn('stroke-secondary dark:stroke-accent h-[16px] w-[17px]', className)}
+    className={cn('stroke-secondary  h-[16px] w-[17px]', className)}
     viewBox="0 0 17 16"
     fill="none">
     <path
@@ -633,7 +633,7 @@ const ReferralProgramIcon = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 16 14"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent h-[14px] w-[16px]', className)}>
+    className={cn('stroke-secondary  h-[14px] w-[16px]', className)}>
     <path d="M11.75 8L15.5 4.25L11.75 0.5" strokeLinecap="round" strokeLinejoin="round" />
     <path
       d="M13 13H1.125C0.95924 13 0.800269 12.9342 0.683058 12.8169C0.565848 12.6997 0.5 12.5408 0.5 12.375V3"
@@ -651,7 +651,7 @@ const ReferralProgramIcon = ({ className }: { className?: string }) => (
 const AffiliateProgramIcon = ({ className }: { className?: string }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className={cn('stroke-secondary dark:stroke-accent h-[14px] w-[20px]', className)}
+    className={cn('stroke-secondary  h-[14px] w-[20px]', className)}
     viewBox="0 0 20 14"
     fill="none">
     <path
@@ -692,34 +692,34 @@ const AffiliatePolicyIcon = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 20 20"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent size-[20px]', className)}>
+    className={cn('stroke-secondary  size-[20px]', className)}>
     <path
       d="M11.6663 1.66669H4.99967C4.55765 1.66669 4.13372 1.84228 3.82116 2.15484C3.5086 2.4674 3.33301 2.89133 3.33301 3.33335V16.6667C3.33301 17.1087 3.5086 17.5326 3.82116 17.8452C4.13372 18.1578 4.55765 18.3334 4.99967 18.3334H14.9997C15.4417 18.3334 15.8656 18.1578 16.1782 17.8452C16.4907 17.5326 16.6663 17.1087 16.6663 16.6667V6.66669L11.6663 1.66669Z"
-      className="stroke-secondary dark:stroke-accent {=$class}"
+      className="stroke-secondary  {=$class}"
       strokeLinecap="round"
       strokeLinejoin="round"
     />
     <path
       d="M13.3337 14.1667H6.66699"
-      className="stroke-secondary dark:stroke-accent {=$class}"
+      className="stroke-secondary  {=$class}"
       strokeLinecap="round"
       strokeLinejoin="round"
     />
     <path
       d="M13.3337 10.8333H6.66699"
-      className="stroke-secondary dark:stroke-accent {=$class}"
+      className="stroke-secondary  {=$class}"
       strokeLinecap="round"
       strokeLinejoin="round"
     />
     <path
       d="M8.33366 7.5H7.50033H6.66699"
-      className="stroke-secondary dark:stroke-accent {=$class}"
+      className="stroke-secondary  {=$class}"
       strokeLinecap="round"
       strokeLinejoin="round"
     />
     <path
       d="M11.667 1.66669V6.66669H16.667"
-      className="stroke-secondary dark:stroke-accent {=$class}"
+      className="stroke-secondary  {=$class}"
       strokeLinecap="round"
       strokeLinejoin="round"
     />
@@ -731,7 +731,7 @@ const TermsConditionsIcon = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 20 20"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent size-[20px]', className)}>
+    className={cn('stroke-secondary  size-[20px]', className)}>
     <path
       d="M10.833 1.66669H4.99967C4.55765 1.66669 4.13372 1.84228 3.82116 2.15484C3.5086 2.4674 3.33301 2.89133 3.33301 3.33335V16.6667C3.33301 17.1087 3.5086 17.5326 3.82116 17.8452C4.13372 18.1578 4.55765 18.3334 4.99967 18.3334H14.9997C15.4417 18.3334 15.8656 18.1578 16.1782 17.8452C16.4907 17.5326 16.6663 17.1087 16.6663 16.6667V7.50002L10.833 1.66669Z"
       strokeLinecap="round"
@@ -746,10 +746,10 @@ const PrivacyIcon = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 20 20"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent size-[20px]', className)}>
+    className={cn('stroke-secondary  size-[20px]', className)}>
     <path
       d="M9.99967 18.3334C9.99967 18.3334 16.6663 15 16.6663 10V4.16669L9.99967 1.66669L3.33301 4.16669V10C3.33301 15 9.99967 18.3334 9.99967 18.3334Z"
-      className="stroke-secondary dark:stroke-accent {=$class}"
+      className="stroke-secondary  {=$class}"
       strokeLinecap="round"
       strokeLinejoin="round"
     />
@@ -761,17 +761,17 @@ const RefundPolicyIcon = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 20 20"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent size-[20px]', className)}>
+    className={cn('stroke-secondary  size-[20px]', className)}>
     <g clipPath="url(#clip0_4483_29796)">
       <path
         d="M10 0.833313V19.1666"
-        className="stroke-secondary dark:stroke-accent {=$class}"
+        className="stroke-secondary  {=$class}"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       <path
         d="M14.1667 4.16669H7.91667C7.14312 4.16669 6.40125 4.47398 5.85427 5.02096C5.30729 5.56794 5 6.30981 5 7.08335C5 7.8569 5.30729 8.59877 5.85427 9.14575C6.40125 9.69273 7.14312 10 7.91667 10H12.0833C12.8569 10 13.5987 10.3073 14.1457 10.8543C14.6927 11.4013 15 12.1431 15 12.9167C15 13.6902 14.6927 14.4321 14.1457 14.9791C13.5987 15.5261 12.8569 15.8334 12.0833 15.8334H5"
-        className="stroke-secondary dark:stroke-accent {=$class}"
+        className="stroke-secondary  {=$class}"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
@@ -789,16 +789,16 @@ const GDPRIcon = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 20 20"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent size-[20px]', className)}>
+    className={cn('stroke-secondary  size-[20px]', className)}>
     <path
       d="M16.6663 17.5V15.8333C16.6663 14.9493 16.3152 14.1014 15.69 13.4763C15.0649 12.8512 14.2171 12.5 13.333 12.5H6.66634C5.78229 12.5 4.93444 12.8512 4.30932 13.4763C3.6842 14.1014 3.33301 14.9493 3.33301 15.8333V17.5"
-      className="stroke-secondary dark:stroke-accent {=$class}"
+      className="stroke-secondary  {=$class}"
       strokeLinecap="round"
       strokeLinejoin="round"
     />
     <path
       d="M10.0003 9.16667C11.8413 9.16667 13.3337 7.67428 13.3337 5.83333C13.3337 3.99238 11.8413 2.5 10.0003 2.5C8.15938 2.5 6.66699 3.99238 6.66699 5.83333C6.66699 7.67428 8.15938 9.16667 10.0003 9.16667Z"
-      className="stroke-secondary dark:stroke-accent {=$class}"
+      className="stroke-secondary  {=$class}"
       strokeLinecap="round"
       strokeLinejoin="round"
     />
@@ -809,7 +809,7 @@ const PricingIcon = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 20 20"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent size-[20px]', className)}>
+    className={cn('stroke-secondary  size-[20px]', className)}>
     <path d="M10 0.833496V19.1668" strokeLinecap="round" strokeLinejoin="round" />
     <path
       d="M14.1667 4.1665H7.91667C7.14312 4.1665 6.40125 4.47379 5.85427 5.02078C5.30729 5.56776 5 6.30962 5 7.08317C5 7.85672 5.30729 8.59858 5.85427 9.14557C6.40125 9.69255 7.14312 9.99984 7.91667 9.99984H12.0833C12.8569 9.99984 13.5987 10.3071 14.1457 10.8541C14.6927 11.4011 15 12.143 15 12.9165C15 13.6901 14.6927 14.4319 14.1457 14.9789C13.5987 15.5259 12.8569 15.8332 12.0833 15.8332H5"
@@ -824,7 +824,7 @@ const LegalNoticeIcon = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 14 16"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent h-4 w-[14px]', className)}>
+    className={cn('stroke-secondary  h-4 w-[14px]', className)}>
     <path
       d="M12.3756 15.5H1.125C0.95924 15.5 0.800268 15.4342 0.683058 15.3169C0.565848 15.1997 0.5 15.0408 0.5 14.875V1.125C0.5 0.95924 0.565848 0.800269 0.683058 0.683058C0.800268 0.565848 0.95924 0.5 1.125 0.5H8.62561L13.0006 4.875V14.875C13.0006 14.9571 12.9844 15.0383 12.953 15.1142C12.9216 15.19 12.8756 15.2589 12.8176 15.3169C12.7595 15.375 12.6906 15.421 12.6148 15.4524C12.539 15.4838 12.4577 15.5 12.3756 15.5Z"
       strokeLinecap="round"
@@ -841,7 +841,7 @@ const SuccessIcon = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 14 19"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent h-[19px] w-[14px]', className)}>
+    className={cn('stroke-secondary  h-[19px] w-[14px]', className)}>
     <path
       d="M6.75 13C10.2018 13 13 10.2018 13 6.75C13 3.29822 10.2018 0.5 6.75 0.5C3.29822 0.5 0.5 3.29822 0.5 6.75C0.5 10.2018 3.29822 13 6.75 13Z"
       strokeLinecap="round"
@@ -861,7 +861,7 @@ const ExploreCompanyIcon = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 17 16"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent h-[16px] w-[17px]', className)}>
+    className={cn('stroke-secondary  h-[16px] w-[17px]', className)}>
     <path
       d="M4.2488 15.4988C4.16673 15.4988 4.08546 15.4826 4.00963 15.4512C3.9338 15.4198 3.8649 15.3738 3.80686 15.3157C3.74882 15.2577 3.70279 15.1888 3.67138 15.113C3.63997 15.0371 3.6238 14.9559 3.6238 14.8738L3.62385 11.5383C3.29043 11.6962 2.92249 11.7672 2.55425 11.7447C2.18601 11.7223 1.82943 11.607 1.51769 11.4097C1.20595 11.2124 0.949172 10.9395 0.771239 10.6163C0.593306 10.2932 0.5 9.93022 0.5 9.5613C0.5 9.19237 0.593306 8.82944 0.771239 8.50626C0.949172 8.18308 1.20595 7.91015 1.51769 7.71286C1.82943 7.51557 2.18601 7.40033 2.55425 7.37786C2.92249 7.35539 3.29043 7.42641 3.62385 7.58433L3.62381 4.2488C3.62381 4.16673 3.63997 4.08545 3.67138 4.00962C3.70279 3.93379 3.74883 3.86489 3.80687 3.80685C3.8649 3.74882 3.9338 3.70278 4.00963 3.67137C4.08546 3.63996 4.16674 3.6238 4.24882 3.6238L7.89683 3.62384C7.73891 3.29042 7.66789 2.92248 7.69036 2.55424C7.71283 2.186 7.82808 1.82943 8.02536 1.51769C8.22265 1.20595 8.49558 0.949171 8.81876 0.771239C9.14194 0.593306 9.50487 0.5 9.87379 0.5C10.2427 0.5 10.6056 0.593306 10.9288 0.771239C11.252 0.949171 11.5249 1.20595 11.7222 1.51769C11.9195 1.82943 12.0348 2.186 12.0572 2.55424C12.0797 2.92248 12.0087 3.29042 11.8508 3.62384L15.4988 3.6238C15.6645 3.6238 15.8235 3.68964 15.9407 3.80685C16.0579 3.92406 16.1238 4.08303 16.1238 4.24879L16.1238 7.58433C15.7904 7.42641 15.4225 7.35539 15.0542 7.37786C14.686 7.40033 14.3294 7.51557 14.0177 7.71286C13.7059 7.91015 13.4491 8.18308 13.2712 8.50626C13.0933 8.82944 13 9.19237 13 9.5613C13 9.93022 13.0933 10.2932 13.2712 10.6163C13.4491 10.9395 13.7059 11.2124 14.0177 11.4097C14.3294 11.607 14.686 11.7223 15.0542 11.7447C15.4225 11.7672 15.7904 11.6962 16.1238 11.5383L16.1238 14.8738C16.1238 15.0396 16.0579 15.1985 15.9407 15.3157C15.8235 15.4329 15.6645 15.4988 15.4988 15.4988L4.2488 15.4988Z"
       strokeLinecap="round"
@@ -875,7 +875,7 @@ const ExploreProductIcon = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 20 20"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent size-5', className)}>
+    className={cn('stroke-secondary  size-5', className)}>
     <g clipPath="url(#clip0_3582_21029)">
       <path
         d="M19.167 17.5001V15.8334C19.1664 15.0948 18.9206 14.3774 18.4681 13.7937C18.0156 13.2099 17.3821 12.793 16.667 12.6084"
@@ -911,7 +911,7 @@ const ExploreResourcesIcon = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 20 20"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent size-5', className)}>
+    className={cn('stroke-secondary  size-5', className)}>
     <path
       d="M18.3337 15.8333C18.3337 16.2754 18.1581 16.6993 17.8455 17.0118C17.5329 17.3244 17.109 17.5 16.667 17.5H3.33366C2.89163 17.5 2.46771 17.3244 2.15515 17.0118C1.84259 16.6993 1.66699 16.2754 1.66699 15.8333V4.16667C1.66699 3.72464 1.84259 3.30072 2.15515 2.98816C2.46771 2.67559 2.89163 2.5 3.33366 2.5H7.50033L9.16699 5H16.667C17.109 5 17.5329 5.17559 17.8455 5.48816C18.1581 5.80072 18.3337 6.22464 18.3337 6.66667V15.8333Z"
       strokeLinecap="round"
@@ -927,7 +927,7 @@ const ExplorePricingAndAccountIcon = ({ className }: { className?: string }) => 
     height={14}
     viewBox="0 0 10 14"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent h-[14px] w-2.5', className)}>
+    className={cn('stroke-secondary  h-[14px] w-2.5', className)}>
     <path d="M8.03598 5.35749L9.29875 6.62026L8.03598 7.88303L6.7732 6.62026L8.03598 5.35749Z" />
     <path d="M3.94282 11.9772L2.68004 13.24L1.41727 11.9772L2.68004 10.7145L3.94282 11.9772Z" />
     <path d="M6.25015 3.57166L7.51292 4.83443L6.25015 6.0972L4.98737 4.83443L6.25015 3.57166Z" />
@@ -947,7 +947,7 @@ const ChangeLogIcon = ({ className }: { className?: string }) => (
     height={16}
     viewBox="0 0 16 16"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent size-4', className)}>
+    className={cn('stroke-secondary  size-4', className)}>
     <path
       d="M5.15965 12.1317C4.27577 14.7833 0.740234 14.7833 0.740234 14.7833C0.740234 14.7833 0.740234 11.2478 3.39188 10.3639"
       strokeLinecap="round"
@@ -978,7 +978,7 @@ const AffiliateIcon = ({ className }: { className?: string }) => (
     height={14}
     viewBox="0 0 20 14"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent h-[14px] w-5', className)}>
+    className={cn('stroke-secondary  h-[14px] w-5', className)}>
     <path
       d="M18.4574 5.59968L16.5264 6.56521L14.0264 1.77755L15.9771 0.80219C16.1237 0.728911 16.2931 0.716117 16.449 0.766565C16.6049 0.817013 16.7348 0.926666 16.8106 1.07191L18.7319 4.75137C18.7704 4.82494 18.7937 4.90543 18.8007 4.98814C18.8077 5.07084 18.7981 5.15411 18.7726 5.23308C18.747 5.31205 18.706 5.38514 18.6519 5.44808C18.5978 5.51102 18.5317 5.56256 18.4574 5.59968V5.59968Z"
       strokeLinecap="round"
@@ -1019,7 +1019,7 @@ const DocsIcon = ({ className }: { className?: string }) => (
     height={20}
     viewBox="0 0 20 20"
     fill="none"
-    className={cn('stroke-secondary dark:stroke-accent size-5', className)}>
+    className={cn('stroke-secondary  size-5', className)}>
     <path
       d="M18.3337 15.8333C18.3337 16.2754 18.1581 16.6993 17.8455 17.0118C17.5329 17.3244 17.109 17.5 16.667 17.5H3.33366C2.89163 17.5 2.46771 17.3244 2.15515 17.0118C1.84259 16.6993 1.66699 16.2754 1.66699 15.8333V4.16667C1.66699 3.72464 1.84259 3.30072 2.15515 2.98816C2.46771 2.67559 2.89163 2.5 3.33366 2.5H7.50033L9.16699 5H16.667C17.109 5 17.5329 5.17559 17.8455 5.48816C18.1581 5.80072 18.3337 6.22464 18.3337 6.66667V15.8333Z"
       strokeLinecap="round"

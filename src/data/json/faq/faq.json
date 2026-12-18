@@ -1,27 +1,27 @@
 [
   {
     "id": 1,
-    "question": "How much does a SaaS MVP build cost?",
-    "answer": "SaaS MVP builds at Vergentos typically range from \u00a315,000 to \u00a360,000 depending on complexity, AI features, and integration scope. Every engagement is fixed-price and scoped against clear deliverables, so you know exactly what you are getting and when."
+    "question": "What types of businesses does Digi InFusion work with?",
+    "answer": "Digi InFusion works with startups, small and medium-sized businesses, established companies, e-commerce businesses, entrepreneurs, personal brands, professional service providers and organisations that need connected digital solutions."
   },
   {
     "id": 2,
-    "question": "Can you integrate AI agents into our existing SaaS?",
-    "answer": "Yes. We embed LLM-powered agents into existing SaaS products with proper authentication, rate limiting, error handling, and cost engineering. Whether using OpenAI, Anthropic Claude, or open-source models, AI features ship production-grade, not as demos."
+    "question": "Can you help with more than one service?",
+    "answer": "Yes. Digi InFusion brings design, development, marketing and automation together through a coordinated approach. We recommend only the services that address a client's actual requirements."
   },
   {
     "id": 3,
-    "question": "Why do you build on Next.js?",
-    "answer": "Next.js gives the strongest balance of performance, scalability, and developer velocity for SaaS products. Server-side rendering, edge deployment, and a mature React ecosystem mean your platform ships faster and scales further without rebuilding."
+    "question": "How does a project begin?",
+    "answer": "A project begins with discovery: understanding the business, audience, requirements, challenges, existing digital presence, budget and timeline. We then define a recommended solution and scope before execution."
   },
   {
     "id": 4,
-    "question": "How does AI integration save my customers time?",
-    "answer": "AI features inside your SaaS handle the repetitive workflows your customers currently waste time on. Document processing, classification, drafting, summarisation, and customer support automation all run inside your product, freeing users for high-value work that needs human judgement."
+    "question": "What is your development approach?",
+    "answer": "We use a four-stage approach: discovery, strategic planning, agile execution and, where agreed, ongoing support for maintenance, improvements and continued consultation."
   },
   {
     "id": 5,
-    "question": "Do you provide ongoing support after launch?",
-    "answer": "Yes. We offer engineering retainers covering performance monitoring, security patching, feature engineering, and architectural advice as your SaaS scales. Most clients move from build engagements onto retainers as their platform grows."
+    "question": "Do you guarantee SEO rankings or advertising results?",
+    "answer": "No. SEO is an ongoing process based on technical quality, useful content, authority and continuous optimisation. Paid advertising is planned and reported honestly around agreed objectives and real performance data."
   }
 ]

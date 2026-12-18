@@ -135,7 +135,7 @@ const AccordionContent: FC<AccordionContentProps> = ({
         height: isActive ? 'auto' : '0px',
         opacity: isActive ? 1 : 0,
       }}>
-      <div ref={innerRef} className="border-t-stroke-2 dark:border-t-stroke-6 border-t pt-5 pb-5 sm:pt-6 sm:pb-8">
+      <div ref={innerRef} className="border-t-stroke-2  border-t pt-5 pb-5 sm:pt-6 sm:pb-8">
         <p>{children}</p>
       </div>
     </div>
